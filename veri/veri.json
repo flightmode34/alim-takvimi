@@ -8211,15 +8211,15 @@
  "kaynaklar": {
   "ilanlar": {
    "durum": "tamam",
-   "son_basari": "2026-12-24T17:09",
+   "son_basari": "2026-12-24T17:11",
    "sayi": 123,
    "mesaj": "HTTP Error 403: Forbidden"
   },
   "sinavlar": {
    "durum": "tamam",
-   "son_basari": "2026-12-24T17:09",
+   "son_basari": "2026-12-24T17:11",
    "sayi": 474
   }
  },
- "guncelleme": "2026-12-24T17:09"
+ "guncelleme": "2026-12-24T17:11"
 }
