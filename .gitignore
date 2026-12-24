@@ -1,0 +1,7 @@
+site/
+veri/metin/
+veri/*.tmp
+__pycache__/
+.claude/
+docs/
+.DS_Store
