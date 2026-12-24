@@ -5,3 +5,5 @@ Resmî kurum sitesi değildir. Bilgiler otomatik özetlenir, ilanın aslı esast
 
 - Çalıştırma: `python3 calistir.py`
 - Test: `python3 -m unittest testler.test_takip`
+
+Tarama yerelde `./tara.sh` ile yapılır; gönderilen veriyle site GitHub Pages üzerinde yenilenir.
