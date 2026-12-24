@@ -8210,15 +8210,16 @@
  },
  "kaynaklar": {
   "ilanlar": {
-   "durum": "tamam",
+   "durum": "hata",
    "son_basari": "2026-12-24T16:45",
-   "sayi": 123
+   "sayi": 123,
+   "mesaj": "HTTP Error 403: Forbidden"
   },
   "sinavlar": {
    "durum": "tamam",
-   "son_basari": "2026-12-24T16:45",
+   "son_basari": "2026-12-24T17:08",
    "sayi": 474
   }
  },
- "guncelleme": "2026-12-24T16:45"
+ "guncelleme": "2026-12-24T17:08"
 }
