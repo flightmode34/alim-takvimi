@@ -2,6 +2,9 @@
 # Kaynakları tarar, değişen veriyi gönderir. Site GitHub'da kendiliğinden yenilenir.
 cd "$(dirname "$0")" || exit 1
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH" LANG=tr_TR.UTF-8
+bugun=$(date +%Y-%m-%d)
+# "gunluk": bugün başarıyla tarandıysa yeniden tarama.
+[ "$1" = gunluk ] && [ "$(cat veri/.son 2>/dev/null)" = "$bugun" ] && exit 0
 echo "== $(date '+%Y-%m-%d %H:%M')"
 
 hata() {
@@ -23,4 +26,5 @@ git add veri
 git diff --cached --quiet || git commit -qm "Veri güncellendi"
 git push -q || hata "Veri GitHub'a gönderilemedi."
 [ $sonuc -eq 0 ] || hata "En az bir kaynak okunamadı. Sitede eski veri duruyor."
+echo "$bugun" > veri/.son
 echo "tamam"
