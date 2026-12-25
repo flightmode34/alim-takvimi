@@ -2990,6 +2990,347 @@
     "basvuru_linki": "https://www.gundogmus.bel.tr"
    },
    "okundu": true
+  },
+  "d4fa66d5c290": {
+   "id": "d4fa66d5c290",
+   "kurum": "Boğaziçi Üniversitesi",
+   "baslik": "3 araştırma görevlisi alacak",
+   "sayi": 3,
+   "tur": "Akademik",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-25",
+   "bitis": "2027-01-08",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": "https://www.bogazici.edu.tr"
+   }
+  },
+  "db97450f2ad0": {
+   "id": "db97450f2ad0",
+   "kurum": "Düzce Üniversitesi",
+   "baslik": "42 öğretim üyesi alacak",
+   "sayi": 42,
+   "tur": "Akademik",
+   "il": "Düzce",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-25",
+   "bitis": "2027-01-08",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "İlköğretim",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": "https://personel.duzce.edu.tr/duyurular"
+   }
+  },
+  "50209c87377d": {
+   "id": "50209c87377d",
+   "kurum": "Düzce Üniversitesi",
+   "baslik": "6 öğretim elemanı alacak",
+   "sayi": 6,
+   "tur": "Akademik",
+   "il": "Düzce",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-25",
+   "bitis": "2027-01-08",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": "http://abas.duzce.edu.tr"
+   }
+  },
+  "9d11274781e9": {
+   "id": "9d11274781e9",
+   "kurum": "Gebze Teknik Üniversitesi",
+   "baslik": "5 adet öğretim üyesi alacak",
+   "sayi": 5,
+   "tur": "Akademik",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-25",
+   "bitis": "2027-01-11",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": "https://pays.gtu.edu.tr"
+   }
+  },
+  "ad8a509a1783": {
+   "id": "ad8a509a1783",
+   "kurum": "Gebze Teknik Üniversitesi",
+   "baslik": "5 adet öğretim elemanı alacak",
+   "sayi": 5,
+   "tur": "Akademik",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-25",
+   "bitis": "2027-01-11",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": "https://pays.gtu.edu.tr"
+   }
+  },
+  "fe4a499eef45": {
+   "id": "fe4a499eef45",
+   "kurum": "İçişleri Bakanlığı",
+   "baslik": "10 il planlama uzman yardımcısı alacak",
+   "sayi": 10,
+   "tur": "Memur",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2027-03-26",
+   "bitis": "2027-04-02",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "var",
+    "puan_turleri": [],
+    "ogrenim": [],
+    "azami_yas": null,
+    "basvuru_linki": "https://www.turkiye.gov.tr"
+   }
+  },
+  "f45cc23dc3f3": {
+   "id": "f45cc23dc3f3",
+   "kurum": "İçişleri Bakanlığı",
+   "baslik": "15 içişleri bakanlığı dernekler denetçi yardımcısı alacak",
+   "sayi": 15,
+   "tur": "Memur",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2027-03-29",
+   "bitis": "2027-04-02",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "var",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": "https://www.turkiye.gov.tr"
+   }
+  },
+  "b3bcd22a7314": {
+   "id": "b3bcd22a7314",
+   "kurum": "İçişleri Bakanlığı",
+   "baslik": "10 stajyer kontrolör alacak",
+   "sayi": 10,
+   "tur": "Memur",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2027-03-22",
+   "bitis": "2027-03-26",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "var",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": "https://kariyerkapisi.gov.tr"
+   }
+  },
+  "fd1b6e7065d1": {
+   "id": "fd1b6e7065d1",
+   "kurum": "Kırklareli Üniversitesi",
+   "baslik": "17 öğretim üyesi alacak",
+   "sayi": 17,
+   "tur": "Akademik",
+   "il": "Kırklareli",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-25",
+   "bitis": "2027-01-08",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": ""
+   }
+  },
+  "fa7721b319aa": {
+   "id": "fa7721b319aa",
+   "kurum": "Kültür ve Turizm Bakanlığı",
+   "baslik": "7 sözleşmeli personel alacak",
+   "sayi": 7,
+   "tur": "Sözleşmeli",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-25",
+   "bitis": "2027-01-08",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": null
+  },
+  "34f5e352c904": {
+   "id": "34f5e352c904",
+   "kurum": "Tekirdağ Namık Kemal Üniversitesi",
+   "baslik": "28 öğretim üyesi alacak",
+   "sayi": 28,
+   "tur": "Akademik",
+   "il": "Tekirdağ",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-25",
+   "bitis": "2027-01-08",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": "http://personel.nku.edu.tr"
+   }
+  },
+  "599acd5006b7": {
+   "id": "599acd5006b7",
+   "kurum": "Şırnak Üniversitesi",
+   "baslik": "16 sözleşmeli personel alacak",
+   "sayi": 16,
+   "tur": "Sözleşmeli",
+   "il": "Şırnak",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-25",
+   "bitis": "2027-01-11",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "belirsiz",
+    "puan_turleri": [],
+    "ogrenim": [],
+    "azami_yas": null,
+    "basvuru_linki": ""
+   }
+  },
+  "31c145e9e646": {
+   "id": "31c145e9e646",
+   "kurum": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
+   "baslik": "52 sözleşmeli personel alacak",
+   "sayi": 52,
+   "tur": "Sözleşmeli",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-30",
+   "bitis": "2027-01-06",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "var",
+    "puan_turleri": [
+     "P93"
+    ],
+    "ogrenim": [
+     "Ön lisans"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+   }
+  },
+  "49d8eaee1b8d": {
+   "id": "49d8eaee1b8d",
+   "kurum": "Devlet Hava Meydanları İşletmesi Genel Müdürlüğü",
+   "baslik": "stajyer ve asistan hava trafik kontrolörü alacak",
+   "sayi": null,
+   "tur": "Memur",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-30",
+   "bitis": "2027-01-06",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "var",
+    "puan_turleri": [
+     "P3"
+    ],
+    "ogrenim": [
+     "Lisans"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": "https://isealimkariyerkapisi.cbiko.gov.tr"
+   }
+  },
+  "d967af01ea01": {
+   "id": "d967af01ea01",
+   "kurum": "Milli Savunma Üniversitesi",
+   "baslik": "61 öğretim elemanı alacak",
+   "sayi": 61,
+   "tur": "Akademik",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2026-12-25",
+   "bitis": "2027-01-08",
+   "ilk_gorulme": "2026-12-25",
+   "okundu": true,
+   "ozet": {
+    "kpss": "belirsiz",
+    "puan_turleri": [],
+    "ogrenim": [],
+    "azami_yas": null,
+    "basvuru_linki": ""
+   }
   }
  },
  "sinavlar": {
@@ -8211,15 +8552,15 @@
  "kaynaklar": {
   "ilanlar": {
    "durum": "tamam",
-   "son_basari": "2026-12-24T17:11",
-   "sayi": 123,
+   "son_basari": "2026-12-25T12:17",
+   "sayi": 129,
    "mesaj": "HTTP Error 403: Forbidden"
   },
   "sinavlar": {
    "durum": "tamam",
-   "son_basari": "2026-12-24T17:11",
+   "son_basari": "2026-12-25T12:17",
    "sayi": 474
   }
  },
- "guncelleme": "2026-12-24T17:11"
+ "guncelleme": "2026-12-25T12:17"
 }
