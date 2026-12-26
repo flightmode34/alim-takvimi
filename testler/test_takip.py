@@ -182,8 +182,10 @@ class Site(unittest.TestCase):
             h = site._detay(k, veri, "2026-12-24")
             self.assertIn("<b>Başvuru sayfasına git</b><small>kariyerkapisi.gov.tr</small>", h)
             self.assertNotIn('<section class="yorumlar"', h)
+            self.assertNotIn('<p class="sayac"', h)
             site.YORUM_URL = "https://ornek.supabase.co"
             self.assertIn('data-ilan="42188d98c065"', site._detay(k, veri, "2026-12-24"))
+            self.assertIn('<p class="sayac" data-url="https://ornek.supabase.co"', site._detay(k, veri, "2026-12-24"))
         finally:
             site.YORUM_URL = eski
 

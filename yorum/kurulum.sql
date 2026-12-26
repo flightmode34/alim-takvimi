@@ -190,3 +190,18 @@ grant select on public.yorumlar to anon;
 grant insert (ilan, ad, metin) on public.yorumlar to anon;
 create policy "herkes okur" on public.yorumlar for select to anon using (true);
 create policy "herkes yazar" on public.yorumlar for insert to anon with check (true);
+
+-- Ziyaretçi sayacı: yalnız toplam sayı tutulur, ziyaretçiye ait hiçbir bilgi tutulmaz. Tarayıcı günde bir kez saydırır.
+create table gizli.sayac (tek boolean primary key default true check (tek), toplam bigint not null default 0);
+insert into gizli.sayac default values;
+alter table gizli.sayac enable row level security;
+revoke all on gizli.sayac from public, anon, authenticated;
+create function public.ziyaret(yeni boolean default false) returns bigint language plpgsql volatile security definer set search_path = '' as $$
+declare n bigint;
+begin
+  if yeni then update gizli.sayac set toplam = toplam + 1 where tek returning toplam into n;
+  else select toplam into n from gizli.sayac where tek; end if;
+  return n;
+end $$;
+revoke all on function public.ziyaret(boolean) from public, authenticated;
+grant execute on function public.ziyaret(boolean) to anon;

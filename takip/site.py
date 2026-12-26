@@ -54,7 +54,7 @@ tbody .alt{font-weight:400}table{border-collapse:collapse;width:100%}th,td{text-
 .yorumlar{margin:36px 0 48px;padding-top:4px;border-top:1px solid var(--cizgi)}.yorumlar h2{font-size:1.35rem}.yorumlar ul{list-style:none;margin:0 0 20px;padding:0}.yorumlar li{padding:12px 16px;margin-bottom:8px;background:var(--kagit);border:1px solid var(--cizgi);border-radius:8px}
 .yorumlar li p{margin:4px 0 0;white-space:pre-line;overflow-wrap:anywhere}.yorumlar time{margin-left:10px;color:var(--soluk);font-size:.85rem}.yorumlar form{display:grid;gap:12px;max-width:640px}.yorumlar textarea{min-height:110px;resize:vertical}
 .yorumlar .dugme{justify-self:start;min-height:48px;margin:0;border:0;font:inherit;font-weight:600;cursor:pointer}.yorumlar .dugme:disabled{opacity:.6}.yorumlar .alt{margin:0;font-size:.88rem}.yorumlar .durum{margin-bottom:12px}.yorumlar .mesaj{margin:0;font-weight:600}.mesaj.kotu{color:var(--acele)}.tuzak{position:absolute;left:-9999px}
-footer{color:var(--soluk);font-size:.88rem;border-top:1px solid var(--cizgi);padding:20px 0 40px}
+footer{color:var(--soluk);font-size:.88rem;border-top:1px solid var(--cizgi);padding:20px 0 40px}.sayac{margin:10px 0 0;text-align:right;font-size:.72rem;opacity:.75}
 .k-memur{--k:#1d5fa8}.k-sozlesmeli{--k:#7a3e9d}.k-isci{--k:#b04a08}.k-akademik{--k:#1b7048}.k-asker{--k:#5b5f1c}.k-belediye{--k:#0b6e7a}.k-diger{--k:#5a6872}.k-hepsi{--k:#14252e}.k-duyuru{--k:#8a5a00}
 .kutular{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 16px}
 .kutular button{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:56px;padding:10px 14px;font:inherit;font-weight:600;line-height:1.2;text-align:left;color:#fff;background:var(--k);border:2px solid transparent;border-radius:8px;cursor:pointer}
@@ -110,6 +110,10 @@ dugme.disabled=true;bitir('Gönderiliyor…');
 try{const [y]=await iste('',{method:'POST',body:JSON.stringify({ilan,ad:d.get('ad'),metin:d.get('metin')})});ul.prepend(yap(y));say();yf.elements.metin.value='';bitir('Yorumun yayınlandı.')}
 catch(h){bitir(h&&h.code==='P0001'?h.message:'Yorum gönderilemedi. Biraz sonra yeniden dene.',1)}
 dugme.disabled=false})}
+const sy=document.querySelector('.sayac');if(sy){const {url,anahtar}=sy.dataset,gun=new Date().toLocaleDateString('sv',{timeZone:'Europe/Istanbul'});let yeni=false;try{yeni=localStorage.getItem('ziyaret')!==gun}catch(_){}
+fetch(url+'/rest/v1/rpc/ziyaret',{method:'POST',headers:{apikey:anahtar,'Content-Type':'application/json'},body:JSON.stringify({yeni})}).then(r=>r.ok?r.json():Promise.reject()).then(n=>{
+if(yeni)try{localStorage.setItem('ziyaret',gun)}catch(_){}
+sy.textContent=Number(n).toLocaleString('tr-TR')+' ziyaret';sy.hidden=false}).catch(()=>{})}
 """
 
 
@@ -140,9 +144,10 @@ def _sayfa(baslik, govde, veri, etkin="", kok=""):
                     if veri["kaynaklar"].get(n, {}).get("durum") == "hata")
     g = veri.get("guncelleme", "")
     son = f"Son kontrol: {tr(g[:10], True)} {g[11:]}. " if g else ""
+    sayac = f'<p class="sayac" data-url="{e(YORUM_URL)}" data-anahtar="{e(YORUM_ANAHTAR)}" hidden></p>' if YORUM_URL else ""
     return f"""<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(baslik)} | {AD}</title><style>{CSS}</style></head><body><header><div class="ic"><a class="logo" href="{kok}index.html">{AD}</a><nav aria-label="Ana menü">{menu}</nav></div></header>
-<main class="ic">{ariza}{govde}</main><footer><div class="ic">{son}{NOT}</div></footer><script>{JS}</script></body></html>"""
+<main class="ic">{ariza}{govde}</main><footer><div class="ic">{son}{NOT}{sayac}</div></footer><script>{JS}</script></body></html>"""
 
 
 def _kat(tur):
