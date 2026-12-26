@@ -3130,7 +3130,8 @@
     "ogrenim": [],
     "azami_yas": null,
     "basvuru_linki": "https://www.turkiye.gov.tr"
-   }
+   },
+   "kalkti": true
   },
   "f45cc23dc3f3": {
    "id": "f45cc23dc3f3",
@@ -3330,6 +3331,51 @@
     "ogrenim": [],
     "azami_yas": null,
     "basvuru_linki": ""
+   }
+  },
+  "91c3a9b9f3aa": {
+   "id": "91c3a9b9f3aa",
+   "kurum": "Konya Teknik Üniversitesi",
+   "baslik": "10 öğretim üyesi alacak",
+   "sayi": 10,
+   "tur": "Akademik",
+   "il": "Konya",
+   "belediye": false,
+   "yayin": "2026-12-26",
+   "baslangic": "2026-12-26",
+   "bitis": "2027-01-09",
+   "ilk_gorulme": "2026-12-26",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linki": "http://www.ktun.edu.tr"
+   }
+  },
+  "218c5ad5b510": {
+   "id": "218c5ad5b510",
+   "kurum": "İçişleri Bakanlığı",
+   "baslik": "20 il planlama uzman yardımcısı alacak",
+   "sayi": 20,
+   "tur": "Memur",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-25",
+   "baslangic": "2027-03-29",
+   "bitis": "2027-04-02",
+   "ilk_gorulme": "2026-12-26",
+   "okundu": true,
+   "ozet": {
+    "kpss": "var",
+    "puan_turleri": [],
+    "ogrenim": [],
+    "azami_yas": null,
+    "basvuru_linki": "https://www.turkiye.gov.tr"
    }
   }
  },
@@ -8552,15 +8598,15 @@
  "kaynaklar": {
   "ilanlar": {
    "durum": "tamam",
-   "son_basari": "2026-12-25T12:17",
-   "sayi": 129,
+   "son_basari": "2026-12-26T10:22",
+   "sayi": 119,
    "mesaj": "HTTP Error 403: Forbidden"
   },
   "sinavlar": {
    "durum": "tamam",
-   "son_basari": "2026-12-25T12:17",
+   "son_basari": "2026-12-26T10:22",
    "sayi": 474
   }
  },
- "guncelleme": "2026-12-25T12:17"
+ "guncelleme": "2026-12-26T10:22"
 }
