@@ -5,6 +5,7 @@ from html import escape as e
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from . import linkler
 from .kaynaklar import AYLAR, KAMUILAN, OSYM_TAKVIM, baslik_yap
 
 AD = "Alım Takvimi"  # çalışma adı
@@ -176,7 +177,7 @@ def _yorumlar(k):
             '<button class="dugme">Yorumu gönder</button><p class="mesaj" role="status"></p></form></section>')
 
 
-def _detay(k, veri):
+def _detay(k, veri, gun):
     o = k.get("ozet") or {}
     bak = "İlanda kontrol et"
     kpss = {"var": "İlanda KPSS geçiyor", "geçmiyor": "İlanda KPSS geçmiyor"}.get(o.get("kpss"), bak)
@@ -186,17 +187,21 @@ def _detay(k, veri):
             ("İl", k["il"] or bak), ("KPSS", kpss), ("İlanda geçen öğrenim düzeyleri", ", ".join(o.get("ogrenim", [])) or bak),
             ("Üst yaş sınırı", f"{o['azami_yas']} yaş" if o.get("azami_yas") else bak), ("Yayın tarihi", tr(k["yayin"], True))]
     dl = "".join(f"<dt>{a}</dt><dd>{e(b)}</dd>" for a, b in alan)
-    link = o.get("basvuru_linki", "")
+    link = linkler.sec(o.get("basvuru_linkleri", []), veri.get("linkler", {}), gun)
     dugme = ""
     if link:
         ad = "Başvuru sayfasına git" if "isealim" in link or "iskur.gov.tr" in link else "Kurumun ilanda verdiği siteye git"
         dugme = _baglanti(link, ad, "asil")
+    ek = ""
+    if "kariyerkapisi" in link and linkler.acik(veri.get("linkler", {}), linkler.EDEVLET, gun):
+        dugme += _baglanti(linkler.EDEVLET, "Açılmazsa e-Devlet’ten gir")
+        ek = "Kariyer Kapısı bazı internet sağlayıcılarında açılmıyor. e-Devlet’te listeden kurumun adını seçebilirsin. "
     kalkti = '<p class="uyari">Bu ilan resmî listeden kaldırılmış. İptal edilmiş olabilir, kurumdan doğrula.</p>' if k.get("kalkti") else ""
     sinif, ad, _ = _kat(k["tur"])
     govde = (f'<h1>{e(k["kurum"])}</h1><p class="k-{sinif}"><span class="rozet">{e(ad)}</span></p><p class="alt is">{e(k["baslik"])}</p>{kalkti}'
              f'<div data-bas="{k["baslangic"]}" data-bit="{k["bitis"]}"><p class="kalan"></p></div><dl>{dl}</dl><h2>Başvuru ve resmî ilan</h2><div class="baglanti">{dugme}'
              f'{_baglanti(KAMUILAN, "Resmî ilanı Kamu İlan’da bul", "" if link else "asil")}</div>'
-             f'<p class="alt">Kamu İlan tek tek ilanlara kalıcı link vermiyor. Açılan sayfada kurum adıyla arayabilirsin.</p>{_yorumlar(k)}')
+             f'<p class="alt">{ek}Kamu İlan tek tek ilanlara kalıcı link vermiyor. Açılan sayfada kurum adıyla arayabilirsin.</p>{_yorumlar(k)}')
     return _sayfa(f'{k["kurum"]} {k["baslik"]}', govde, veri, kok="../")
 
 
@@ -218,7 +223,8 @@ def _sinavlar(veri, gun):
         for etiket, adlar in sutun:
             t = "<br>".join(_bolunur(aralik(a, True)) for ad, a in g["a"].items() if ad in adlar)
             h += f'<td data-ad="{etiket}"><span>{t}</span></td>' if t else '<td class="bos">–</td>'
-        satir += f'<tr><th scope="row"><a href="{e(g["s"]["link"])}" rel="noopener">{e(kod)}</a><br><span class="alt">{e(g["s"]["ad"])}</span></th>{h}</tr>'
+        ad = f'<a href="{e(g["s"]["link"])}" rel="noopener">{e(kod)}</a>' if linkler.acik(veri.get("linkler", {}), g["s"]["link"], gun) else e(kod)
+        satir += f'<tr><th scope="row">{ad}<br><span class="alt">{e(g["s"]["ad"])}</span></th>{h}</tr>'
     return (f'<h1>ÖSYM sınav takvimi</h1><p class="alt">{len(grup)} sınav, en yakın tarihe göre sıralı. '
             f'Kaynak: <a href="{OSYM_TAKVIM}" rel="noopener">ÖSYM</a></p><div class="kaydir"><table><thead><tr><th>Sınav</th><th>Başvuru</th>'
             f'<th>Geç başvuru</th><th>Sınav günü</th><th>Sonuç</th></tr></thead><tbody>{satir}</tbody></table></div>')
@@ -261,4 +267,4 @@ def uret(veri, klasor, bugun):
     (klasor / "arsiv.html").write_text(_sayfa("Arşiv", ars, veri, "arsiv.html"))
     (klasor / "sinavlar.html").write_text(_sayfa("ÖSYM sınav takvimi", _sinavlar(veri, gun), veri, "sinavlar.html"))
     for k in hepsi:
-        (klasor / "ilan" / f'{k["id"]}.html').write_text(_detay(k, veri))
+        (klasor / "ilan" / f'{k["id"]}.html').write_text(_detay(k, veri, gun))

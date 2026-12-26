@@ -3,7 +3,7 @@ import unittest
 from datetime import date
 from pathlib import Path
 
-from takip import depo, kaynaklar, ozet, site
+from takip import depo, kaynaklar, linkler, ozet, site
 
 GUN = date(2026, 12, 24)
 
@@ -61,19 +61,19 @@ class Ozet(unittest.TestCase):
                         "Duyuru www.csb.gov.tr. Başvurular (https://kariyerkapisi.gov.tr/isealim) üzerinden yapılır.")
         self.assertEqual((r["kpss"], r["puan_turleri"], r["azami_yas"]), ("var", ["P3"], 35))
         self.assertEqual(r["ogrenim"], ["Lisans"])
-        self.assertEqual(r["basvuru_linki"], "https://kariyerkapisi.gov.tr/isealim")
+        self.assertEqual(r["basvuru_linkleri"][0], "https://kariyerkapisi.gov.tr/isealim")
 
     def test_iskur_basvurusu_duyuru_sitesine_yeglenir(self):
         r = ozet.ozetle("(İŞKUR) esube.iskur.gov.tr adresi üzerinden elektronik giriş yaparak başvurularını yapabilir. "
                         "Duyurular https://yhgm.saglik.gov.tr adresinde ilan edilir. Soru: ik@yhgm.saglik.gov.tr")
-        self.assertEqual(r["basvuru_linki"], "https://esube.iskur.gov.tr")
+        self.assertEqual(r["basvuru_linkleri"][0], "https://esube.iskur.gov.tr")
 
     def test_kpss_aranmaz(self):
         self.assertEqual(ozet.ozetle("Adaylarda KPSS şartı aranmaz.")["kpss"], "belirsiz")
 
     def test_bos_ve_yabanci(self):
         self.assertIsNone(ozet.ozetle("  "))
-        self.assertEqual(ozet.ozetle("Başvuru https://kotu.example.com/gov.tr adresinden")["basvuru_linki"], "")
+        self.assertEqual(ozet.ozetle("Başvuru https://kotu.example.com/gov.tr adresinden")["basvuru_linkleri"], [])
 
     def test_okunamayan_tabloda_kpss_yok_denmez(self):
         self.assertEqual(ozet.ozetle("Sözleşmeli personel alınacaktır.")["kpss"], "belirsiz")
@@ -88,6 +88,30 @@ class Ozet(unittest.TestCase):
 
     def test_onlisans_lisans_sayilmaz(self):
         self.assertEqual(ozet.ozetle("Ön lisans mezunu veya yüksek lisans")["ogrenim"], ["Ön lisans", "Lisansüstü"])
+
+
+    def test_kapanan_kariyer_kapisi_ve_mevzuat(self):
+        r = ozet.ozetle("Başvuru https://isealimkariyerkapisi.cbiko.gov.tr üzerinden yapılır.")
+        self.assertEqual(r["basvuru_linkleri"], ["https://kariyerkapisi.gov.tr/isealim"])
+        r = ozet.ozetle("Başvuru yönergesi https://www.x.edu.tr/mevzuat adresindedir. Form https://personel.x.edu.tr/formlar adresindedir.")
+        self.assertEqual(r["basvuru_linkleri"][0], "https://personel.x.edu.tr/formlar")
+
+
+class Linkler(unittest.TestCase):
+    def test_degerlendirme(self):
+        d = linkler.degerlendir
+        self.assertEqual([d(200, 0, "<title>Belediye</title>"), d(200, 0, "<title>Sayfa Bulunamadı</title>"), d(404, 0, ""),
+                          d(0, 6, ""), d(503, 0, ""), d(0, 28, ""), d(302, 47, "")],
+                         ["tamam", "kirik", "kirik", "kirik", "gecici", "gecici", "gecici"])
+
+    def test_denenmemis_ve_kirik_link_yayimlanmaz(self):
+        a, b, c = "https://a.gov.tr/x", "https://b.gov.tr", "https://c.gov.tr"
+        eski = {b: {"durum": "tamam", "son": "2026-12-22"}, c: {"durum": "tamam", "son": "2026-12-20"}, a: {"durum": "tamam", "son": "2026-12-23"}}
+        l = linkler.denetle([a, b, c, "https://a.gov.tr"], eski, GUN,
+                            lambda u: {a: "kirik", b: "gecici", c: "gecici"}.get(u, "tamam"))
+        self.assertEqual([linkler.acik(l, x, "2026-12-24") for x in (a, b, c, "https://yeni.gov.tr")], [False, True, False, False])
+        self.assertEqual(linkler.sec([a], l, "2026-12-24"), "https://a.gov.tr")
+        self.assertEqual(linkler.sec([c], l, "2026-12-24"), "")
 
 
 def kayit(i="a", bit="2027-01-05", **k):
@@ -150,15 +174,16 @@ class Site(unittest.TestCase):
 
 
     def test_baglanti_ve_yorum(self):
-        k = kayit("42188d98c065", tur="Memur", belediye=False, sayi=1, ozet={"basvuru_linki": "https://www.kariyerkapisi.gov.tr/isealim"})
+        k = kayit("42188d98c065", tur="Memur", belediye=False, sayi=1, ozet={"basvuru_linkleri": ["https://kariyerkapisi.gov.tr/isealim"]})
+        veri = {"kaynaklar": {}, "linkler": {"https://kariyerkapisi.gov.tr/isealim": {"durum": "tamam", "son": "2026-12-24"}}}
         eski = site.YORUM_URL
         try:
             site.YORUM_URL = ""
-            h = site._detay(k, {"kaynaklar": {}})
+            h = site._detay(k, veri, "2026-12-24")
             self.assertIn("<b>Başvuru sayfasına git</b><small>kariyerkapisi.gov.tr</small>", h)
             self.assertNotIn('<section class="yorumlar"', h)
             site.YORUM_URL = "https://ornek.supabase.co"
-            self.assertIn('data-ilan="42188d98c065"', site._detay(k, {"kaynaklar": {}}))
+            self.assertIn('data-ilan="42188d98c065"', site._detay(k, veri, "2026-12-24"))
         finally:
             site.YORUM_URL = eski
 

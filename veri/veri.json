@@ -20,7 +20,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://pdb.giresun.edu.tr"
+    "basvuru_linkleri": [
+     "https://pdb.giresun.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -44,7 +46,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.igdir.edu.tr/mevzuat"
+    "basvuru_linkleri": [
+     "https://personel.igdir.edu.tr/formlar-ve-belgeler",
+     "https://www.igdir.edu.tr/mevzuat"
+    ]
    },
    "okundu": true
   },
@@ -67,7 +72,7 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -98,7 +103,11 @@
      "Lisans"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.csb.gov.tr",
+     "https://ais.gazi.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -127,7 +136,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://hacibayram.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -152,7 +164,10 @@
      "Ön lisans"
     ],
     "azami_yas": 30,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr",
+     "https://pdb.samsun.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -177,7 +192,9 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.izmir-dikili.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.izmir-dikili.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -202,7 +219,9 @@
      "Lisans"
     ],
     "azami_yas": 30,
-    "basvuru_linki": "http://www.pazar.bel.tr"
+    "basvuru_linkleri": [
+     "http://www.pazar.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -227,7 +246,9 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "http://www.pazar.bel.tr"
+    "basvuru_linkleri": [
+     "http://www.pazar.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -252,7 +273,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr",
+     "https://www.tekirdag.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -279,7 +303,9 @@
      "Lisans"
     ],
     "azami_yas": 30,
-    "basvuru_linki": "https://www.saraykent.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.saraykent.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -303,7 +329,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://akbys.sbu.edu.tr"
+    "basvuru_linkleri": [
+     "https://akbys.sbu.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -342,7 +370,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "http://www.erbakan.edu.tr"
+    "basvuru_linkleri": [
+     "http://www.erbakan.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -369,7 +399,11 @@
      "Ön lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.balikesir.edu.tr",
+     "http://www.balikesir.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -393,7 +427,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.agri.edu.tr"
+    "basvuru_linkleri": [
+     "https://www.agri.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -417,7 +453,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.agri.edu.tr"
+    "basvuru_linkleri": [
+     "https://www.agri.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -441,7 +479,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.agri.edu.tr"
+    "basvuru_linkleri": [
+     "https://www.agri.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -462,7 +502,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -483,7 +523,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -506,7 +546,7 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -531,7 +571,11 @@
      "Lisans"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://kariyerkapisi.gov.tr",
+     "https://vgm.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -557,7 +601,11 @@
      "Lisans"
     ],
     "azami_yas": 40,
-    "basvuru_linki": "https://esube.iskur.gov.tr"
+    "basvuru_linkleri": [
+     "https://esube.iskur.gov.tr",
+     "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx",
+     "https://yhgm.saglik.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -581,7 +629,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.siirt.edu.tr"
+    "basvuru_linkleri": [
+     "https://www.siirt.edu.tr",
+     "https://pdb.siirt.edu.tr/detay/formlar/857540.html"
+    ]
    },
    "okundu": true
   },
@@ -605,7 +656,11 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://esakit.eskisehir.edu.tr"
+    "basvuru_linkleri": [
+     "https://esakit.eskisehir.edu.tr",
+     "https://www.eskisehir.edu.tr",
+     "http://www.eskisehir.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -629,7 +684,11 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://esakit.eskisehir.edu.tr"
+    "basvuru_linkleri": [
+     "https://esakit.eskisehir.edu.tr",
+     "https://www.eskisehir.edu.tr",
+     "http://www.eskisehir.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -658,7 +717,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.devletarsivleri.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -682,7 +744,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.tarsus.edu.tr"
+    "basvuru_linkleri": [
+     "https://www.tarsus.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -703,7 +767,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -762,7 +826,11 @@
      "Lisans"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.ktb.gov.tr",
+     "https://kapadokyaalan.ktb.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -783,7 +851,11 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": "https://esube.iskur.gov.tr"
+    "basvuru_linkleri": [
+     "https://esube.iskur.gov.tr",
+     "http://www.tcdd.gov.tr",
+     "https://www.turkiye.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -808,7 +880,9 @@
      "Ön lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx"
+    "basvuru_linkleri": [
+     "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx"
+    ]
    },
    "okundu": true
   },
@@ -833,7 +907,9 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx"
+    "basvuru_linkleri": [
+     "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx"
+    ]
    },
    "okundu": true
   },
@@ -860,7 +936,11 @@
      "Ön lisans"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.devtiyatro.gov.tr",
+     "https://kariyerkapisi.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -884,7 +964,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://akds.erbakan.edu.tr"
+    "basvuru_linkleri": [
+     "https://akds.erbakan.edu.tr",
+     "https://www.erbakan.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -908,7 +991,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://pays.gtu.edu.tr"
+    "basvuru_linkleri": [
+     "https://pays.gtu.edu.tr",
+     "https://www.gtu.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -948,7 +1034,11 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "http://w3.beun.edu.tr"
+    "basvuru_linkleri": [
+     "http://w3.beun.edu.tr",
+     "https://kms.kaysis.gov.tr/Home/Kurum/59441486",
+     "http://personel.beun.edu.tr/icerik/12/mevzuat.html"
+    ]
    },
    "okundu": true
   },
@@ -972,7 +1062,7 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -993,7 +1083,10 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": "https://basvuru.btu.edu.tr"
+    "basvuru_linkleri": [
+     "https://basvuru.btu.edu.tr",
+     "https://idari.btu.edu.tr/pdb"
+    ]
    },
    "okundu": true
   },
@@ -1017,7 +1110,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://personelbasvuru.ebyu.edu.tr"
+    "basvuru_linkleri": [
+     "https://personelbasvuru.ebyu.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1041,7 +1136,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://gaunay.gantep.edu.tr"
+    "basvuru_linkleri": [
+     "https://gaunay.gantep.edu.tr",
+     "http://www.gantep.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1062,7 +1160,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -1087,7 +1185,11 @@
      "Lisans"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.turkiye.gov.tr/hazine-ve-maliye-kariyer-kapisi-kamu-ise-alim?islem=ilan",
+     "https://www.hmb.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -1108,7 +1210,10 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.tarimorman.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -1132,7 +1237,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "http://www.samsun.edu.tr"
+    "basvuru_linkleri": [
+     "http://www.samsun.edu.tr",
+     "https://pdb.samsun.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1155,7 +1263,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.samsun.edu.tr"
+    "basvuru_linkleri": [
+     "https://www.samsun.edu.tr",
+     "http://www.samsun.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1188,7 +1299,10 @@
     ],
     "ogrenim": [],
     "azami_yas": 35,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.hmb.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -1211,7 +1325,10 @@
     ],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr",
+     "https://www.milliparklar.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -1232,7 +1349,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -1253,7 +1370,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -1281,7 +1398,9 @@
      "Lisans"
     ],
     "azami_yas": 30,
-    "basvuru_linki": "https://www.kadikoy.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.kadikoy.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -1306,7 +1425,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://sbsgm.saglik.gov.tr/Eklenti/41828/0/ozgecmisdoc.doc"
+    ]
    },
    "okundu": true
   },
@@ -1330,7 +1452,7 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -1355,7 +1477,9 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.adiyaman.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.adiyaman.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -1378,7 +1502,7 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -1403,7 +1527,10 @@
      "Lisans"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://sinav.diyanet.gov.tr"
+    "basvuru_linkleri": [
+     "https://sinav.diyanet.gov.tr",
+     "https://sinavodeme.diyanet.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -1428,7 +1555,10 @@
      "Lisans"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://sinav.diyanet.gov.tr"
+    "basvuru_linkleri": [
+     "https://sinav.diyanet.gov.tr",
+     "https://sinavodeme.diyanet.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -1453,7 +1583,9 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://sinav.diyanet.gov.tr"
+    "basvuru_linkleri": [
+     "https://sinav.diyanet.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -1477,7 +1609,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.bogazici.edu.tr"
+    "basvuru_linkleri": [
+     "https://www.bogazici.edu.tr",
+     "https://bogazici.edu.tr/tr/pages/formlar/343"
+    ]
    },
    "okundu": true
   },
@@ -1500,7 +1635,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://ubys.ibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1"
+    "basvuru_linkleri": [
+     "https://ubys.ibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1"
+    ]
    },
    "okundu": true
   },
@@ -1524,7 +1661,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "http://ubys.tibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris"
+    "basvuru_linkleri": [
+     "http://ubys.tibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris",
+     "https://tibu.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1549,7 +1689,9 @@
      "Ön lisans"
     ],
     "azami_yas": 30,
-    "basvuru_linki": "https://www.konya.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.konya.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -1576,7 +1718,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.konya.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.konya.bel.tr",
+     "https://memuralim.konya.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -1601,7 +1746,9 @@
      "Ön lisans"
     ],
     "azami_yas": 30,
-    "basvuru_linki": "https://www.mersin.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.mersin.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -1627,7 +1774,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.adalet.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -1650,7 +1800,10 @@
     ],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.adalet.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -1675,7 +1828,10 @@
      "Lise"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "http://www.artuklu.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1701,7 +1857,11 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.turkiye.gov.tr/sgk-tescil-ve-hizmet-dokumu",
+     "https://bidb.hacettepe.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1726,7 +1886,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.emirdag.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.emirdag.bel.tr",
+     "https://iwww.emirdag.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -1795,7 +1958,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://pdb.giresun.edu.tr"
+    "basvuru_linkleri": [
+     "https://pdb.giresun.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1819,7 +1984,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://ikbasvuru.sdu.edu.tr"
+    "basvuru_linkleri": [
+     "https://ikbasvuru.sdu.edu.tr",
+     "http://persdb.sdu.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1843,7 +2011,11 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://ikbasvuru.sdu.edu.tr"
+    "basvuru_linkleri": [
+     "https://ikbasvuru.sdu.edu.tr",
+     "http://persdb.sdu.edu.tr",
+     "https://www.turkiye.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -1867,7 +2039,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.sirnak.edu.tr"
+    "basvuru_linkleri": [
+     "https://www.sirnak.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1892,7 +2066,10 @@
      "Lise"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.ogm.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -1916,7 +2093,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://basvuru.kafkas.edu.tr"
+    "basvuru_linkleri": [
+     "https://basvuru.kafkas.edu.tr",
+     "https://www.kafkas.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1944,7 +2124,9 @@
      "Lisansüstü"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim"
+    ]
    },
    "okundu": true
   },
@@ -1968,7 +2150,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "http://www.balikesir.edu.tr"
+    "basvuru_linkleri": [
+     "http://www.balikesir.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -1997,7 +2181,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.personel.gazi.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -2041,7 +2228,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2070,7 +2259,9 @@
      "Lisans"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim"
+    ]
    },
    "okundu": true
   },
@@ -2095,7 +2286,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://personeltemin.msb.gov.tr"
+    "basvuru_linkleri": [
+     "https://personeltemin.msb.gov.tr",
+     "https://www.personeltemin.msb.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2116,7 +2310,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -2140,7 +2334,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://basvuru.klu.edu.tr"
+    "basvuru_linkleri": [
+     "https://basvuru.klu.edu.tr",
+     "https://www.klu.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -2161,7 +2358,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -2182,7 +2379,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -2207,7 +2404,11 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://personel.comu.edu.tr",
+     "http://personel.comu.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -2230,7 +2431,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://bogazici.edu.tr/tr/announcements"
+    "basvuru_linkleri": [
+     "https://bogazici.edu.tr/tr/announcements"
+    ]
    },
    "okundu": true
   },
@@ -2255,7 +2458,11 @@
      "Lisans"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr",
+     "https://www.hmb.gov.tr",
+     "https://www.muhasebat.hmb.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2283,7 +2490,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr",
+     "http://www.ndk.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2304,7 +2514,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -2328,7 +2538,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://pdb.alanya.edu.tr"
+    "basvuru_linkleri": [
+     "https://pdb.alanya.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -2352,7 +2564,11 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://pdb.alanya.edu.tr"
+    "basvuru_linkleri": [
+     "https://pdb.alanya.edu.tr",
+     "https://aksekimyo.alanya.edu.tr",
+     "https://muhendislik.alanya.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -2376,7 +2592,11 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://personelilan.sinop.edu.tr"
+    "basvuru_linkleri": [
+     "https://personelilan.sinop.edu.tr",
+     "https://pdb.sinop.edu.tr/belgeler",
+     "https://kalite.sinop.edu.tr/wp-content/uploads/sites/14/2022/10/SNU-ARM-009-KVK-"
+    ]
    },
    "okundu": true
   },
@@ -2400,7 +2620,11 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://personelilan.sinop.edu.tr"
+    "basvuru_linkleri": [
+     "https://personelilan.sinop.edu.tr",
+     "https://www.sinop.edu.tr",
+     "https://pdb.sinop.edu.tr/wp-content/uploads/sites/111/2021/01/ogretim_Elemani_Kadrolarina_Ait_Basvuru_Dilekcesi-2.doc"
+    ]
    },
    "okundu": true
   },
@@ -2425,7 +2649,10 @@
      "Lise"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.btu.edu.tr"
+    ]
    },
    "okundu": true
   },
@@ -2449,7 +2676,10 @@
      "Lise"
     ],
     "azami_yas": 27,
-    "basvuru_linki": "https://personeltemin.msb.gov.tr"
+    "basvuru_linkleri": [
+     "https://personeltemin.msb.gov.tr",
+     "https://www.kkk.tsk.tr"
+    ]
    },
    "okundu": true
   },
@@ -2473,7 +2703,9 @@
      "Lise"
     ],
     "azami_yas": 25,
-    "basvuru_linki": "https://personeltemin.msb.gov.tr"
+    "basvuru_linkleri": [
+     "https://personeltemin.msb.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2511,7 +2743,9 @@
     ],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": "https://www.tcdd.gov.tr/duyurular"
+    "basvuru_linkleri": [
+     "https://www.tcdd.gov.tr/duyurular"
+    ]
    },
    "okundu": true
   },
@@ -2536,7 +2770,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.ktb.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2568,7 +2805,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.tarimorman.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2594,7 +2834,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2619,7 +2861,9 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.safranbolu.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.safranbolu.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -2654,7 +2898,11 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://kariyerkapisi.gov.tr",
+     "https://www.kuzka.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2679,7 +2927,7 @@
      "Ön lisans"
     ],
     "azami_yas": 30,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    },
    "okundu": true
   },
@@ -2704,7 +2952,9 @@
      "Lise"
     ],
     "azami_yas": 30,
-    "basvuru_linki": "https://www.gerede.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.gerede.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -2729,7 +2979,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.ytb.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2754,7 +3007,9 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://mucur.bel.tr"
+    "basvuru_linkleri": [
+     "https://mucur.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -2781,7 +3036,9 @@
      "Lisans"
     ],
     "azami_yas": 30,
-    "basvuru_linki": "https://www.bursa.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.bursa.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -2806,7 +3063,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.basyayla.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.basyayla.bel.tr",
+     "https://www.başyayla.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -2831,7 +3091,11 @@
      "Lisans"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://www.turkiye.gov.tr/svk-is-basvurusu"
+    "basvuru_linkleri": [
+     "https://www.turkiye.gov.tr/svk-is-basvurusu",
+     "http://www.iski.gov.tr",
+     "https://www.iski.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2857,7 +3121,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://teftis.saglik.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2887,7 +3154,9 @@
      "Lisans"
     ],
     "azami_yas": 35,
-    "basvuru_linki": "https://www.gib.gov.tr"
+    "basvuru_linkleri": [
+     "https://www.gib.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2912,7 +3181,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.suen.gov.tr"
+    ]
    },
    "okundu": true
   },
@@ -2937,7 +3209,9 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://mudurnu.bel.tr"
+    "basvuru_linkleri": [
+     "https://mudurnu.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -2962,7 +3236,9 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.akseki.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.akseki.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -2987,7 +3263,9 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.gundogmus.bel.tr"
+    "basvuru_linkleri": [
+     "https://www.gundogmus.bel.tr"
+    ]
    },
    "okundu": true
   },
@@ -3012,7 +3290,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.bogazici.edu.tr"
+    "basvuru_linkleri": [
+     "https://www.bogazici.edu.tr",
+     "https://bogazici.edu.tr/tr/pages/formlar/343"
+    ]
    }
   },
   "db97450f2ad0": {
@@ -3036,7 +3317,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://personel.duzce.edu.tr/duyurular"
+    "basvuru_linkleri": [
+     "https://personel.duzce.edu.tr/duyurular",
+     "http://abas.duzce.edu.tr"
+    ]
    }
   },
   "50209c87377d": {
@@ -3060,7 +3344,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "http://abas.duzce.edu.tr"
+    "basvuru_linkleri": [
+     "http://abas.duzce.edu.tr",
+     "https://personel.duzce.edu.tr/duyurular"
+    ]
    }
   },
   "9d11274781e9": {
@@ -3084,7 +3371,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://pays.gtu.edu.tr"
+    "basvuru_linkleri": [
+     "https://pays.gtu.edu.tr",
+     "https://www.gtu.edu.tr"
+    ]
    }
   },
   "ad8a509a1783": {
@@ -3108,7 +3398,10 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://pays.gtu.edu.tr"
+    "basvuru_linkleri": [
+     "https://pays.gtu.edu.tr",
+     "https://www.gtu.edu.tr"
+    ]
    }
   },
   "fe4a499eef45": {
@@ -3129,7 +3422,11 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": "https://www.turkiye.gov.tr"
+    "basvuru_linkleri": [
+     "https://www.turkiye.gov.tr",
+     "https://www.icisleri.gov.tr",
+     "https://www.icisleri.gov.tr/personel"
+    ]
    },
    "kalkti": true
   },
@@ -3153,7 +3450,11 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://www.turkiye.gov.tr"
+    "basvuru_linkleri": [
+     "https://www.turkiye.gov.tr",
+     "https://www.icisleri.gov.tr",
+     "https://www.icisleri.gov.tr/personel"
+    ]
    }
   },
   "b3bcd22a7314": {
@@ -3176,7 +3477,11 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr",
+     "https://www.turkiye.gov.tr",
+     "https://www.icisleri.gov.tr/personel"
+    ]
    }
   },
   "fd1b6e7065d1": {
@@ -3200,7 +3505,7 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    }
   },
   "fa7721b319aa": {
@@ -3238,7 +3543,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "http://personel.nku.edu.tr"
+    "basvuru_linkleri": [
+     "http://personel.nku.edu.tr"
+    ]
    }
   },
   "599acd5006b7": {
@@ -3259,7 +3566,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    }
   },
   "31c145e9e646": {
@@ -3284,7 +3591,10 @@
      "Ön lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://kariyerkapisi.gov.tr/isealim"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.dhmi.gov.tr"
+    ]
    }
   },
   "49d8eaee1b8d": {
@@ -3309,7 +3619,10 @@
      "Lisans"
     ],
     "azami_yas": null,
-    "basvuru_linki": "https://isealimkariyerkapisi.cbiko.gov.tr"
+    "basvuru_linkleri": [
+     "https://kariyerkapisi.gov.tr/isealim",
+     "https://www.dhmi.gov.tr"
+    ]
    }
   },
   "d967af01ea01": {
@@ -3330,7 +3643,7 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": ""
+    "basvuru_linkleri": []
    }
   },
   "91c3a9b9f3aa": {
@@ -3354,7 +3667,9 @@
      "Lisansüstü"
     ],
     "azami_yas": null,
-    "basvuru_linki": "http://www.ktun.edu.tr"
+    "basvuru_linkleri": [
+     "http://www.ktun.edu.tr"
+    ]
    }
   },
   "218c5ad5b510": {
@@ -3375,7 +3690,11 @@
     "puan_turleri": [],
     "ogrenim": [],
     "azami_yas": null,
-    "basvuru_linki": "https://www.turkiye.gov.tr"
+    "basvuru_linkleri": [
+     "https://www.turkiye.gov.tr",
+     "https://www.icisleri.gov.tr",
+     "https://www.icisleri.gov.tr/personel"
+    ]
    }
   }
  },
@@ -8598,15 +8917,609 @@
  "kaynaklar": {
   "ilanlar": {
    "durum": "tamam",
-   "son_basari": "2026-12-26T10:22",
+   "son_basari": "2026-12-26T15:15",
    "sayi": 119,
    "mesaj": "HTTP Error 403: Forbidden"
   },
   "sinavlar": {
    "durum": "tamam",
-   "son_basari": "2026-12-26T10:22",
+   "son_basari": "2026-12-26T15:15",
    "sayi": 474
   }
  },
- "guncelleme": "2026-12-26T10:22"
+ "guncelleme": "2026-12-26T15:15",
+ "linkler": {
+  "http://abas.duzce.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://persdb.sdu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://personel.beun.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://personel.beun.edu.tr/icerik/12/mevzuat.html": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://personel.nku.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://ubys.tibu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://ubys.tibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://w3.beun.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://www.artuklu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://www.balikesir.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://www.erbakan.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://www.eskisehir.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://www.gantep.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://www.iski.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://www.ktun.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://www.ndk.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://www.pazar.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "http://www.samsun.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://ais.gazi.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://akbys.sbu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://akds.erbakan.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://basvuru.btu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://basvuru.kafkas.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://basvuru.klu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://bidb.hacettepe.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://bogazici.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://bogazici.edu.tr/tr/pages/formlar/343": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://esakit.eskisehir.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://esube.iskur.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://gaunay.gantep.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://hacibayram.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://idari.btu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://idari.btu.edu.tr/pdb": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://ikbasvuru.sdu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://iwww.emirdag.bel.tr": {
+   "durum": "kirik",
+   "son": ""
+  },
+  "https://kapadokyaalan.ktb.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://kariyerkapisi.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://kariyerkapisi.gov.tr/isealim": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://kms.kaysis.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://kms.kaysis.gov.tr/Home/Kurum/59441486": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://memuralim.konya.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://mucur.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://pays.gtu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://pdb.giresun.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://pdb.samsun.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://pdb.siirt.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://pdb.siirt.edu.tr/detay/formlar/857540.html": {
+   "durum": "kirik",
+   "son": ""
+  },
+  "https://personel.duzce.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://personel.duzce.edu.tr/duyurular": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://personel.igdir.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://personel.igdir.edu.tr/formlar-ve-belgeler": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://personelbasvuru.ebyu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://personeltemin.msb.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://sbsgm.saglik.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://sbsgm.saglik.gov.tr/Eklenti/41828/0/ozgecmisdoc.doc": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://sinav.diyanet.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://sinavodeme.diyanet.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://teftis.saglik.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://tibu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://ubys.ibu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://ubys.ibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://vgm.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.adalet.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.adiyaman.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.agri.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.balikesir.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.basyayla.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.başyayla.bel.tr": {
+   "durum": "kirik",
+   "son": ""
+  },
+  "https://www.bogazici.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.btu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.bursa.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.csb.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.devletarsivleri.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.devtiyatro.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.dhmi.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.emirdag.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.erbakan.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.eskisehir.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.gerede.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.gib.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.gtu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.gundogmus.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.hmb.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.icisleri.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.icisleri.gov.tr/personel": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.igdir.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.igdir.edu.tr/mevzuat": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.iski.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.izmir-dikili.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.kadikoy.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.kafkas.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.kkk.tsk.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.klu.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.konya.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.ktb.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.kuzka.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.mersin.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.milliparklar.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.muhasebat.hmb.gov.tr": {
+   "durum": "kirik",
+   "son": ""
+  },
+  "https://www.ogm.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/1": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/10": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/11": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/12": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/13": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/15": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/16": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/17": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/18": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/19": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/2": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/21": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/22": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/25": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/27": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/29": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/3": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/36": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/39": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/45": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/46": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/47": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/5": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/54": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/57": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/6": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/7": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/8": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.osym.gov.tr/SinavGrubu/Index/9": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.personel.gazi.edu.tr": {
+   "durum": "kirik",
+   "son": ""
+  },
+  "https://www.personeltemin.msb.gov.tr": {
+   "durum": "kirik",
+   "son": ""
+  },
+  "https://www.safranbolu.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.samsun.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.saraykent.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.siirt.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.sirnak.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.tarimorman.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.tarsus.edu.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.tcdd.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.tcdd.gov.tr/duyurular": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.tekirdag.bel.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.turkiye.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.turkiye.gov.tr/arama?aranan=Kariyer%20Kap%C4%B1s%C4%B1": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.turkiye.gov.tr/hazine-ve-maliye-kariyer-kapisi-kamu-ise-alim?islem=ilan": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.turkiye.gov.tr/sgk-tescil-ve-hizmet-dokumu": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://www.turkiye.gov.tr/svk-is-basvurusu": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  },
+  "https://yhgm.saglik.gov.tr": {
+   "durum": "tamam",
+   "son": "2026-12-26"
+  }
+ }
 }

@@ -27,8 +27,9 @@ def pdf_metni(veri):
         return subprocess.run(komut, capture_output=True, text=True, timeout=60, check=True).stdout
 
 
-def _basvuru_linki(t):
-    adaylar = []
+def _basvuru_linkleri(t):
+    """En olası başvuru adresi başta olmak üzere ilanda geçen en çok üç resmî adres."""
+    adaylar = {}
     for m in re.finditer(r"(?<![@\w.-])(?:https?://|www\.|(?=[\w.-]+\.(?:gov|bel|edu)\.tr\b))[^\s()<>\"'“”’,;@]+(?!@)", t, re.I):
         adres = m.group(0).rstrip(".:/")
         if not adres.lower().startswith("http"):
@@ -39,11 +40,14 @@ def _basvuru_linki(t):
             continue
         if not sunucu.endswith(_RESMI) or sunucu.endswith("osym.gov.tr"):
             continue
+        if sunucu.endswith("kariyerkapisi.cbiko.gov.tr"):  # Kariyer Kapısı'nın kapanan eski adresi
+            adres, sunucu = "https://kariyerkapisi.gov.tr/isealim", "kariyerkapisi.gov.tr"
         cevre = kucuk(t[max(0, m.start() - 200):m.end() + 120])
         puan = (("başvuru" in cevre) + 3 * ("isealim" in adres.lower()) + ("kariyerkapisi" in sunucu)
-                + 2 * ("iskur.gov.tr" in sunucu))
-        adaylar.append((puan, -m.start(), adres))
-    return max(adaylar)[2] if adaylar else ""
+                + 2 * ("iskur.gov.tr" in sunucu)
+                - 2 * bool(re.search(r"mevzuat|y[oö]nerge|y[oö]netmeli", adres, re.I)))
+        adaylar[adres] = max(adaylar.get(adres, (-9, 0)), (puan, -m.start()))
+    return sorted(adaylar, key=adaylar.get, reverse=True)[:3]
 
 
 def il_bul(metin):
@@ -80,4 +84,4 @@ def ozetle(metin):
     if kpss == "geçmiyor" and not ogr:
         kpss = "belirsiz"  # şart tablosu okunamamış olabilir
     return {"kpss": kpss, "puan_turleri": [f"P{p}" for p in puan], "ogrenim": ogr,
-            "azami_yas": yas[0] if len(set(yas)) == 1 else None, "basvuru_linki": _basvuru_linki(t)}
+            "azami_yas": yas[0] if len(set(yas)) == 1 else None, "basvuru_linkleri": _basvuru_linkleri(t)}

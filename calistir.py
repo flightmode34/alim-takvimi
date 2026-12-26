@@ -7,7 +7,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from takip import depo, kaynaklar, ozet, site
+from takip import depo, kaynaklar, linkler, ozet, site
 
 KOK = Path(__file__).resolve().parent
 VERI = KOK / "veri" / "veri.json"
@@ -64,6 +64,16 @@ def main():
                 k["ozet"] = ozet.ozetle(metin)
                 if k["belediye"] and not k["il"]:
                     k["il"] = ozet.il_bul(metin)
+        # Yayımlanacak her link önce açılıp denenir
+        adresler = {linkler.EDEVLET} | {s["link"] for s in veri["sinavlar"].values() if s["bitis"] >= bugun.isoformat()}
+        for k in veri["ilanlar"].values():
+            if k["bitis"] >= bugun.isoformat():
+                for a in (k.get("ozet") or {}).get("basvuru_linkleri", []):
+                    adresler.update([a, *linkler.yedekler(a)])
+        veri["linkler"] = linkler.denetle(adresler, veri.get("linkler", {}), bugun)
+        for a, d in veri["linkler"].items():
+            if d["durum"] != "tamam":
+                print(f"UYARI link {d['durum']}: {a}", file=sys.stderr)
         veri["guncelleme"] = damga
         VERI.parent.mkdir(exist_ok=True)
         gecici = VERI.with_suffix(".tmp")
