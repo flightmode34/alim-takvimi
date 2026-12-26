@@ -149,5 +149,24 @@ class Site(unittest.TestCase):
             self.assertIn("İlanda kontrol et", (Path(d) / "ilan" / "a.html").read_text())
 
 
+    def test_baglanti_ve_yorum(self):
+        k = kayit("42188d98c065", tur="Memur", belediye=False, sayi=1, ozet={"basvuru_linki": "https://www.kariyerkapisi.gov.tr/isealim"})
+        eski = site.YORUM_URL
+        try:
+            site.YORUM_URL = ""
+            h = site._detay(k, {"kaynaklar": {}})
+            self.assertIn("<b>Başvuru sayfasına git</b><small>kariyerkapisi.gov.tr</small>", h)
+            self.assertNotIn('<section class="yorumlar"', h)
+            site.YORUM_URL = "https://ornek.supabase.co"
+            self.assertIn('data-ilan="42188d98c065"', site._detay(k, {"kaynaklar": {}}))
+        finally:
+            site.YORUM_URL = eski
+
+    def test_sinav_tarihi_dar_sutunda_bolunur(self):
+        # Blogger'ın word-break kuralı ve bölünmeyen tarihler sınav adını tek harfe sıkıştırıyordu
+        self.assertEqual(site._bolunur("1 Ocak 2027 – 7 Ocak 2027"), "<span>1 Ocak 2027 –</span> <span>7 Ocak 2027</span>")
+        self.assertIn("word-break:normal", site.CSS)
+
+
 if __name__ == "__main__":
     unittest.main()
