@@ -13,8 +13,8 @@ NOT = ("Bu site resmî kurum değildir. Bilgiler resmî ilanlardan otomatik öze
 
 # Yorumların tutulduğu Supabase projesi (kurulum: yorum/kurulum.sql). Anahtar herkese açık türdendir, gizli değildir.
 # Adres boşsa yorum bölümü sayfaya hiç konmaz.
-YORUM_URL = os.environ.get("YORUM_URL", "")
-YORUM_ANAHTAR = os.environ.get("YORUM_ANAHTAR", "")
+YORUM_URL = os.environ.get("YORUM_URL", "https://aneseuqmzsfvdtezbpqq.supabase.co")
+YORUM_ANAHTAR = os.environ.get("YORUM_ANAHTAR", "sb_publishable_Q8UXlahpJhXYYquz7vtznA_S1LJ25_k")
 
 # tür: (sınıf, görünen ad, açıklama). Sıra sayfadaki sıradır.
 KATEGORI = {
