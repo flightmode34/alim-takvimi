@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2' lang='tr' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<meta charset='utf-8'/>
+<meta content='width=device-width,initial-scale=1' name='viewport'/>
+<title>Alım Takvimi | Kamu alımları ve sınavlar</title>
+<meta content='Memur, sözleşmeli ve işçi alımları ile ÖSYM sınav takvimi, son başvuru gününe göre. Resmî kurum değildir.' name='description'/>
+<b:skin><![CDATA[
+body{margin:0;background:#eef2f4;color:#14252e;font:16px/1.5 "Avenir Next","Segoe UI",Roboto,sans-serif}
+#bekle{max-width:980px;margin:0 auto;padding:40px 16px}
+#bos,.navbar,#navbar{display:none}
+]]></b:skin>
+</head>
+<body>
+<div id='sayfa'><p id='bekle'>İlanlar yükleniyor…</p></div>
+<div id='bos'><b:section id='main' showaddelement='no'/></div>
+<script>
+//<![CDATA[
+(function(){
+var KAYNAK='https://flightmode34.github.io/alim-takvimi/';
+var kutu=document.getElementById('sayfa'),stil=null;
+function yol(){var h=location.hash.replace(/^#\/?/,'');return /^(index|sinavlar|arsiv|ilan\/[0-9a-f]+)$/.test(h)?h:'index'}
+function goster(){
+  var y=yol();
+  fetch(KAYNAK+y+'.html').then(function(r){if(!r.ok)throw new Error(r.status);return r.text()}).then(function(m){
+    if(y!==yol())return;
+    var s=new DOMParser().parseFromString(m,'text/html');
+    if(!stil){stil=document.createElement('style');document.head.appendChild(stil)}
+    stil.textContent=s.querySelector('style').textContent;
+    s.querySelectorAll('a[href]').forEach(function(a){
+      var h=a.getAttribute('href');
+      if(/^https?:/.test(h)){a.target='_blank';return}
+      a.setAttribute('href','#/'+h.replace(/^(\.\.\/)+/,'').replace(/\.html$/,'').replace(/^index$/,''));
+    });
+    var js=s.querySelector('body > script').textContent;
+    s.querySelectorAll('script').forEach(function(x){x.remove()});
+    kutu.innerHTML=s.body.innerHTML;document.title=s.title;scrollTo(0,0);
+    new Function(js)();
+  }).catch(function(){kutu.innerHTML='<p id="bekle">İlanlar şu an yüklenemedi. Sayfayı biraz sonra yenile.</p>'});
+}
+addEventListener('hashchange',goster);goster();
+})();
+//]]>
+</script>
+</body>
+</html>

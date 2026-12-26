@@ -136,6 +136,10 @@ class Site(unittest.TestCase):
             self.assertNotIn("ilan/eski.html", h)
             self.assertIn("ilan/eski.html", (Path(d) / "arsiv.html").read_text())
             self.assertIn("resmî kurum değil", h)
+            self.assertIn('<section class="bolum k-memur" data-tur="Memur">', h)
+            veri["ilanlar"]["a"]["tur"] = "Bilinmeyen"
+            site.uret(veri, Path(d), GUN)
+            self.assertIn('data-tur="Diğer"><h2>Diğer', (Path(d) / "index.html").read_text())
             veri["ilanlar"]["a"]["tur"] = "Düzeltme ve iptal"
             site.uret(veri, Path(d), GUN)
             h = (Path(d) / "index.html").read_text()

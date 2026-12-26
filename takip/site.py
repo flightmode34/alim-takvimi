@@ -9,6 +9,16 @@ AD = "Alım Takvimi"  # çalışma adı
 NOT = ("Bu site resmî kurum değildir. Bilgiler resmî ilanlardan otomatik özetlenir; "
        "başvurmadan önce şartları ve tarihleri ilanın aslından doğrulayın.")
 
+# tür: (sınıf, görünen ad, açıklama). Sıra sayfadaki sıradır.
+KATEGORI = {
+    "Memur": ("memur", "Memur", "Kadrolu memur, uzman ve müfettiş yardımcısı, zabıta, itfaiye"),
+    "Sözleşmeli": ("sozlesmeli", "Sözleşmeli", "Kurumların ve üniversitelerin sözleşmeli personel alımları"),
+    "İşçi": ("isci", "İşçi", "Sürekli ve geçici işçi alımları"),
+    "Akademik": ("akademik", "Akademik", "Öğretim üyesi, öğretim görevlisi, araştırma görevlisi"),
+    "Askerî ve güvenlik": ("asker", "Asker ve polis", "Subay, astsubay, uzman erbaş ve emniyet alımları"),
+    "Diğer": ("diger", "Diğer", "Türü ilan başlığından anlaşılmayan alımlar"),
+}
+
 CSS = """
 :root{--zemin:#eef2f4;--kagit:#fff;--murekkep:#14252e;--soluk:#566a75;--cizgi:#cfd9de;--ana:#0b5563;--acele:#b3261e;--yakin:#8a5a00}
 @media(prefers-color-scheme:dark){:root{--zemin:#0e181d;--kagit:#152329;--murekkep:#e6eef1;--soluk:#9db0b9;--cizgi:#2b3d45;--ana:#6cc5d6;--acele:#ff8f85;--yakin:#e9b657}}
@@ -20,7 +30,7 @@ header .ic{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-t
 nav{display:flex;gap:20px}nav a{padding:8px 0;text-decoration:none}nav a[aria-current]{font-weight:700;border-bottom:3px solid}
 h1{font-size:clamp(1.6rem,4.5vw,2.3rem);line-height:1.15;margin:32px 0 8px;text-wrap:balance}h2{font-size:1.15rem;margin:28px 0 8px}
 .alt{color:var(--soluk);margin:0 0 20px}.uyari{border:1px solid var(--yakin);color:var(--yakin);padding:10px 14px;border-radius:6px}
-form{display:grid;grid-template-columns:2fr repeat(4,1fr);gap:10px;margin-bottom:12px}
+form{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:10px;margin-bottom:20px}
 label{font-size:.82rem;color:var(--soluk)}input,select{display:block;width:100%;min-height:44px;margin-top:3px;padding:8px 10px;font:inherit;color:var(--murekkep);background:var(--kagit);border:1px solid var(--cizgi);border-radius:6px}
 .liste{list-style:none;margin:0 0 40px;padding:0;background:var(--kagit);border:1px solid var(--cizgi);border-radius:8px;overflow:hidden}
 .liste li+li{border-top:1px solid var(--cizgi)}.liste a{display:grid;grid-template-columns:92px 1fr auto;gap:16px;align-items:center;padding:14px 18px;color:inherit;text-decoration:none}
@@ -32,7 +42,18 @@ dt,dd{margin:0;padding:10px 0}dt{color:var(--soluk)}.dugme{display:inline-block;
 .ikinci{background:none;color:var(--ana);border:1px solid}.kaydir{overflow-x:auto;background:var(--kagit);border:1px solid var(--cizgi);border-radius:8px;margin-bottom:40px}
 tbody .alt{font-weight:400}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:12px 16px;border-top:1px solid var(--cizgi);vertical-align:top}thead th{border:0;color:var(--soluk);font-size:.85rem}td{white-space:nowrap}
 footer{color:var(--soluk);font-size:.88rem;border-top:1px solid var(--cizgi);padding:20px 0 40px}
-@media(max-width:700px){form{grid-template-columns:1fr 1fr}form label:first-child{grid-column:1/-1}.liste a{grid-template-columns:68px 1fr;gap:4px 12px;padding:14px}.tarih{grid-column:2;text-align:left}dl{grid-template-columns:1fr}dt{padding-bottom:0}dd{padding-top:0}}
+.k-memur{--k:#1d5fa8}.k-sozlesmeli{--k:#7a3e9d}.k-isci{--k:#b04a08}.k-akademik{--k:#1b7048}.k-asker{--k:#5b5f1c}.k-belediye{--k:#0b6e7a}.k-diger{--k:#5a6872}.k-hepsi{--k:#14252e}.k-duyuru{--k:#8a5a00}
+.kutular{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 16px}
+.kutular button{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:56px;padding:10px 14px;font:inherit;font-weight:600;line-height:1.2;text-align:left;color:#fff;background:var(--k);border:2px solid transparent;border-radius:8px;cursor:pointer}
+.kutular button b{font-size:1.25rem;font-variant-numeric:tabular-nums}.kutular.secili button:not([aria-pressed=true]){opacity:.55}
+.kutular button[aria-pressed=true]{box-shadow:0 0 0 2px var(--zemin),0 0 0 5px var(--k)}button:focus-visible{outline:3px solid var(--ana);outline-offset:3px}
+.k-hepsi button,button.k-hepsi{border-color:var(--cizgi)}
+.bolum{margin:0 0 28px}.bolum h2{display:flex;justify-content:space-between;gap:12px;margin:0;padding:10px 18px;background:var(--k);color:#fff;border-radius:8px 8px 0 0}
+.bolum .liste{margin:0;border-radius:0 0 8px 8px;border-width:0 1px 1px 0}.bolum .liste li,.arsiv li{border-left:5px solid var(--k)}.bolum .aciklama{margin:0;padding:8px 18px;background:var(--kagit);border:1px solid var(--cizgi);border-width:0 1px 1px 1px;border-left:5px solid var(--k);color:var(--soluk);font-size:.88rem}
+.tumu{display:block;width:100%;min-height:48px;margin-top:8px;font:inherit;font-weight:600;color:var(--murekkep);background:var(--kagit);border:2px solid var(--k);border-radius:8px;cursor:pointer}
+.rozet{display:inline-block;padding:1px 9px;border-radius:4px;background:var(--k);color:#fff;font-size:.78rem;font-weight:600}
+@media(max-width:700px){.kutular{grid-template-columns:1fr 1fr;gap:8px}form{grid-template-columns:repeat(3,1fr);gap:8px}form label:first-child{grid-column:1/-1}select{padding:8px 4px}h1{margin-top:22px}.liste a{grid-template-columns:68px 1fr;gap:4px 12px;padding:14px}.tarih{grid-column:2;text-align:left}dl{grid-template-columns:1fr}.kaydir thead,.bos{display:none}.kaydir table,.kaydir tbody,.kaydir tr,.kaydir th{display:block}.kaydir tr{padding:12px 14px;border-top:1px solid var(--cizgi)}.kaydir tr:first-child{border:0}.kaydir th{padding:0 0 6px;border:0}
+.kaydir td{padding:3px 0;border:0;white-space:normal}.kaydir td[data-ad]{display:grid;grid-template-columns:104px 1fr;gap:8px}.kaydir td::before{content:attr(data-ad);color:var(--soluk)}dt{padding-bottom:0}dd{padding-top:0}}
 """
 
 JS = """
@@ -44,12 +65,23 @@ if(s<0){x.dataset.durum='bitti';x.hidden=x.tagName==='LI'&&!x.closest('.arsiv');
 else if(b>0){x.dataset.durum='yakinda';n=b;y='gün sonra açılıyor';c='bekle'}
 else{x.dataset.durum='acik';n=s;y=s?'gün kaldı':'bugün son gün';if(s<=3)c='acele'}
 k.className='kalan '+c;k.innerHTML='<b>'+n+'</b>'+y});
-const f=document.querySelector('form');if(f){const sirala=()=>{const u=document.querySelector('.liste');
-[...u.children].sort((a,b)=>{const p=x=>x.dataset.durum==='acik'?fark(x.dataset.bit):1000+fark(x.dataset.bas);return p(a)-p(b)}).forEach(x=>u.append(x))};sirala();
-const suz=()=>{const d=new FormData(f),q=d.get('ara').toLocaleLowerCase('tr');let n=0;
-document.querySelector('.liste').querySelectorAll('li').forEach(x=>{const v=x.dataset,g=v.durum!=='bitti'&&(!q||v.ara.includes(q))&&(!d.get('durum')||v.durum===d.get('durum'))
-&&(!d.get('tur')||(d.get('tur')==='belediye'?v.belediye==='1':v.tur===d.get('tur')))&&(!d.get('il')||v.il===d.get('il'))&&(!d.get('ogr')||v.ogr.split('|').includes(d.get('ogr')));
-x.hidden=!g;n+=g});document.getElementById('sayi').textContent=n?n+' ilan gösteriliyor':'Bu filtrelere uyan ilan yok. Bir filtreyi kaldırıp yeniden dene.'};
+const f=document.querySelector('form');if(f){const AZ=5,kutular=document.querySelector('.kutular'),bolumler=[...document.querySelectorAll('.bolum[data-tur]')];
+let tur='';try{tur=sessionStorage.getItem('tur')||''}catch(_){}
+const uyar=(v,t)=>!t||(t==='belediye'?v.belediye==='1':v.tur===t);
+const canli=[...document.querySelectorAll('.bolum[data-tur] li')].filter(x=>x.dataset.durum!=='bitti');
+kutular.querySelectorAll('button').forEach(b=>{const n=canli.filter(x=>uyar(x.dataset,b.value)).length;b.querySelector('b').textContent=n;b.hidden=!n});
+if(!kutular.querySelector('button[value="'+tur+'"]:not([hidden])'))tur='';
+const p=x=>x.dataset.durum==='acik'?fark(x.dataset.bit):1000+fark(x.dataset.bas);
+bolumler.forEach(b=>{const u=b.querySelector('.liste');[...u.children].sort((x,y)=>p(x)-p(y)).forEach(x=>u.append(x))});
+const suz=()=>{const d=new FormData(f),q=d.get('ara').trim().toLocaleLowerCase('tr'),dar=!tur&&!q&&!d.get('durum')&&!d.get('il')&&!d.get('ogr');let n=0;
+bolumler.forEach(b=>{let m=0;b.querySelectorAll('li').forEach(x=>{const v=x.dataset,g=v.durum!=='bitti'&&uyar(v,tur)&&(!q||v.ara.includes(q))&&(!d.get('durum')||v.durum===d.get('durum'))
+&&(!d.get('il')||v.il===d.get('il'))&&(!d.get('ogr')||v.ogr.split('|').includes(d.get('ogr')));m+=g;x.hidden=!g||(dar&&m>AZ)});
+b.hidden=!m;b.querySelector('h2 span').textContent=m+' ilan';const t=b.querySelector('.tumu');t.hidden=!(dar&&m>AZ);t.textContent=m+' ilanın hepsini göster';n+=m});
+kutular.classList.toggle('secili',!!tur);kutular.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.value===tur));
+document.getElementById('sayi').textContent=n?n+' ilan, son başvuru gününe göre sıralı':'Bu seçimlere uyan ilan yok. Birini kaldırıp yeniden dene.'};
+const sec=t=>{tur=t;try{sessionStorage.setItem('tur',t)}catch(_){}suz()};
+kutular.addEventListener('click',x=>{const b=x.target.closest('button');if(b)sec(b.value===tur?'':b.value)});
+bolumler.forEach(b=>b.querySelector('.tumu').addEventListener('click',()=>{sec(b.dataset.tur);kutular.scrollIntoView()}));
 f.addEventListener('input',suz);f.addEventListener('submit',x=>x.preventDefault());suz()}
 """
 
@@ -81,12 +113,18 @@ def _sayfa(baslik, govde, veri, etkin="", kok=""):
 <main class="ic">{ariza}{govde}</main><footer><div class="ic">{son}{NOT}</div></footer><script>{JS}</script></body></html>"""
 
 
-def _satir(k):
+def _kat(tur):
+    return KATEGORI.get(tur, ("duyuru", tur, "") if tur == "Düzeltme ve iptal" else KATEGORI["Diğer"])
+
+
+def _satir(k, rozet=False):
     o = k.get("ozet") or {}
     ara = " ".join((k["kurum"], k["baslik"], k["il"])).replace("I", "ı").replace("İ", "i").lower()
-    return (f'<li data-bas="{k["baslangic"]}" data-bit="{k["bitis"]}" data-tur="{e(k["tur"])}" data-il="{e(k["il"])}" '
+    sinif, ad, _ = _kat(k["tur"])
+    ek = f'<span class="rozet">{e(ad)}</span><br>' if rozet else ""
+    return (f'<li class="k-{sinif}" data-bas="{k["baslangic"]}" data-bit="{k["bitis"]}" data-tur="{e(k["tur"] if k["tur"] in KATEGORI else "Diğer")}" data-il="{e(k["il"])}" '
             f'data-belediye="{int(k["belediye"])}" data-ogr="{e("|".join(o.get("ogrenim", [])))}" data-ara="{e(ara)}">'
-            f'<a href="ilan/{k["id"]}.html"><span class="kalan"></span><span><span class="kurum">{e(k["kurum"])}</span>'
+            f'<a href="ilan/{k["id"]}.html"><span class="kalan"></span><span>{ek}<span class="kurum">{e(k["kurum"])}</span>'
             f'<br><span class="is">{e(k["baslik"])}</span></span><span class="tarih">{aralik(k)}</span></a></li>')
 
 
@@ -106,7 +144,8 @@ def _detay(k, veri):
         ad = "Başvuru sayfasına git" if "isealim" in link or "iskur.gov.tr" in link else "İlanda verilen siteye git"
         dugme = f'<a class="dugme" href="{e(link)}" rel="noopener">{ad}</a>'
     kalkti = '<p class="uyari">Bu ilan resmî listeden kaldırılmış. İptal edilmiş olabilir, kurumdan doğrula.</p>' if k.get("kalkti") else ""
-    govde = (f'<h1>{e(k["kurum"])}</h1><p class="alt is">{e(k["baslik"])}</p>{kalkti}'
+    sinif, ad, _ = _kat(k["tur"])
+    govde = (f'<h1>{e(k["kurum"])}</h1><p class="k-{sinif}"><span class="rozet">{e(ad)}</span></p><p class="alt is">{e(k["baslik"])}</p>{kalkti}'
              f'<div data-bas="{k["baslangic"]}" data-bit="{k["bitis"]}"><p class="kalan"></p></div><dl>{dl}</dl><p>{dugme}'
              f'<a class="dugme ikinci" href="{KAMUILAN}" rel="noopener">Resmî ilanı Kamu İlan\'da bul</a></p>'
              f'<p class="alt">Kamu İlan tek tek ilanlara kalıcı link vermiyor. Açılan sayfada kurum adıyla arayabilirsin.</p>')
@@ -124,9 +163,13 @@ def _sinavlar(veri, gun):
         return min(a["bitis"] for a in g["a"].values() if a["bitis"] >= gun)
 
     satir = ""
+    sutun = (("Başvuru", ("Ön başvuru", "Başvuru")), ("Geç başvuru", ("Geç başvuru",)),
+             ("Sınav günü", ("Sınav",)), ("Sonuç", ("Sonuç", "Sonuç açıklama")))
     for kod, g in sorted(grup.items(), key=lambda x: (sira(x[1]), x[0])):
-        h = "".join("<td>" + ("<br>".join(aralik(a, True) for ad, a in g["a"].items() if ad in adlar) or "–") + "</td>"
-                    for adlar in (("Ön başvuru", "Başvuru"), ("Geç başvuru",), ("Sınav",), ("Sonuç", "Sonuç açıklama")))
+        h = ""
+        for etiket, adlar in sutun:
+            t = "<br>".join(aralik(a, True) for ad, a in g["a"].items() if ad in adlar)
+            h += f'<td data-ad="{etiket}"><span>{t}</span></td>' if t else '<td class="bos">–</td>'
         satir += f'<tr><th scope="row"><a href="{e(g["s"]["link"])}" rel="noopener">{e(kod)}</a><br><span class="alt">{e(g["s"]["ad"])}</span></th>{h}</tr>'
     return (f'<h1>ÖSYM sınav takvimi</h1><p class="alt">{len(grup)} sınav, en yakın tarihe göre sıralı. '
             f'Kaynak: <a href="{OSYM_TAKVIM}" rel="noopener">ÖSYM</a></p><div class="kaydir"><table><thead><tr><th>Sınav</th><th>Başvuru</th>'
@@ -149,16 +192,23 @@ def uret(veri, klasor, bugun):
     ikili = lambda s: [(x, x) for x in s]
     form = ('<form><label>Ara<input name="ara" type="search" placeholder="Kurum veya meslek"></label>'
             + _secim("durum", "Durum", [("acik", "Başvurusu açık"), ("yakinda", "Yakında açılacak")])
-            + _secim("tur", "Tür", [("belediye", "Belediyeler")] + ikili(sorted({k["tur"] for k in guncel}, key=sira_tr)))
             + _secim("il", "İl", ikili(sorted({k["il"] for k in guncel if k["il"]}, key=sira_tr)))
             + _secim("ogr", "Öğrenim", ikili(("İlköğretim", "Lise", "Ön lisans", "Lisans", "Lisansüstü"))) + "</form>")
-    ana = (f'<h1>Kamu alımları, son başvuru gününe göre</h1><p class="alt" id="sayi" aria-live="polite">{len(guncel)} ilan</p>'
-           f'{form}<ul class="liste">{"".join(map(_satir, guncel))}</ul>')
+    grup = {t: [k for k in guncel if (k["tur"] if k["tur"] in KATEGORI else "Diğer") == t] for t in KATEGORI}
+    kutu = [("", "hepsi", "Tüm ilanlar", len(guncel))] + [(t, KATEGORI[t][0], KATEGORI[t][1], len(g)) for t, g in grup.items() if g]
+    kutu.insert(-1 if grup["Diğer"] else len(kutu), ("belediye", "belediye", "Belediyeler", sum(k["belediye"] for k in guncel)))
+    kutular = "".join(f'<button type="button" class="k-{s}" value="{e(d)}" aria-pressed="false">{e(ad)}<b>{n}</b></button>'
+                      for d, s, ad, n in kutu)
+    bolum = "".join(f'<section class="bolum k-{KATEGORI[t][0]}" data-tur="{e(t)}"><h2>{e(KATEGORI[t][1])}<span>{len(g)} ilan</span></h2>'
+                    f'<p class="aciklama">{e(KATEGORI[t][2])}</p><ul class="liste">{"".join(map(_satir, g))}</ul>'
+                    f'<button type="button" class="tumu" hidden></button></section>' for t, g in grup.items() if g)
+    ana = (f'<h1>Kamu alımları</h1><p class="alt" id="sayi" aria-live="polite">{len(guncel)} ilan</p>'
+           f'<div class="kutular" role="group" aria-label="Kategoriler">{kutular}</div>{form}{bolum}')
     if duyuru:
-        ana += ('<h2>Düzeltme, iptal ve süre uzatma duyuruları</h2><p class="alt">Önceki ilanlarda yapılan değişiklikler. '
-                f'Bunlar yeni alım değildir.</p><ul class="liste duyuru">{"".join(map(_satir, duyuru))}</ul>')
+        ana += ('<section class="bolum k-duyuru"><h2>Düzeltme, iptal ve süre uzatma duyuruları</h2><p class="aciklama">Önceki ilanlarda yapılan değişiklikler. '
+                f'Bunlar yeni alım değildir.</p><ul class="liste duyuru">{"".join(map(_satir, duyuru))}</ul></section>')
     ars = '<h1>Arşiv</h1><p class="alt">Süresi dolan veya resmî listeden kaldırılan ilanlar.</p>'
-    ars += f'<ul class="liste arsiv">{"".join(map(_satir, eski))}</ul>' if eski else "<p>Henüz arşivlenen ilan yok.</p>"
+    ars += f'<ul class="liste arsiv">{"".join(_satir(k, True) for k in eski)}</ul>' if eski else "<p>Henüz arşivlenen ilan yok.</p>"
     (klasor / "index.html").write_text(_sayfa("Kamu alımları", ana, veri, "index.html"))
     (klasor / "arsiv.html").write_text(_sayfa("Arşiv", ars, veri, "arsiv.html"))
     (klasor / "sinavlar.html").write_text(_sayfa("ÖSYM sınav takvimi", _sinavlar(veri, gun), veri, "sinavlar.html"))
