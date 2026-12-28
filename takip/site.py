@@ -268,6 +268,7 @@ def uret(veri, klasor, bugun):
                 f'Bunlar yeni alım değildir.</p><ul class="liste duyuru">{"".join(map(_satir, duyuru))}</ul></section>')
     ars = '<h1>Arşiv</h1><p class="alt">Süresi dolan veya resmî listeden kaldırılan ilanlar.</p>'
     ars += f'<ul class="liste arsiv">{"".join(_satir(k, True) for k in eski)}</ul>' if eski else "<p>Henüz arşivlenen ilan yok.</p>"
+    (klasor / "gizlilik.html").write_text((Path(__file__).parent / "gizlilik.html").read_text())
     (klasor / "index.html").write_text(_sayfa("Kamu alımları", ana, veri, "index.html"))
     (klasor / "arsiv.html").write_text(_sayfa("Arşiv", ars, veri, "arsiv.html"))
     (klasor / "sinavlar.html").write_text(_sayfa("ÖSYM sınav takvimi", _sinavlar(veri, gun), veri, "sinavlar.html"))
