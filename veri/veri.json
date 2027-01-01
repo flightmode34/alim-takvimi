@@ -7685,7 +7685,8 @@
      "https://ubys.idu.edu.tr/HRM/AkademikBasvuru/Person",
      "https://hukuk.idu.edu.tr"
     ]
-   }
+   },
+   "kalkti": true
   },
   "352b406fc1b2": {
    "id": "352b406fc1b2",
@@ -7767,7 +7768,8 @@
      "https://ubys.idu.edu.tr/HRM/AkademikBasvuru/Person",
      "https://muhendislik.idu.edu.tr"
     ]
-   }
+   },
+   "kalkti": true
   },
   "c930e8c73bdf": {
    "id": "c930e8c73bdf",
@@ -9153,7 +9155,21 @@
    "yayin": "2026-12-31",
    "baslangic": "2026-12-31",
    "bitis": "2027-01-14",
-   "ilk_gorulme": "2026-12-31"
+   "ilk_gorulme": "2026-12-31",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://www.uludag.edu.tr",
+     "http://www.uludag.edu.tr/personel"
+    ]
+   }
   },
   "0164b7040532": {
    "id": "0164b7040532",
@@ -9166,7 +9182,21 @@
    "yayin": "2026-12-31",
    "baslangic": "2026-12-31",
    "bitis": "2027-01-14",
-   "ilk_gorulme": "2026-12-31"
+   "ilk_gorulme": "2026-12-31",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://www.uludag.edu.tr",
+     "http://www.uludag.edu.tr/personel"
+    ]
+   }
   },
   "7df5a790b44d": {
    "id": "7df5a790b44d",
@@ -9179,7 +9209,22 @@
    "yayin": "2026-12-31",
    "baslangic": "2026-12-31",
    "bitis": "2027-01-14",
-   "ilk_gorulme": "2026-12-31"
+   "ilk_gorulme": "2026-12-31",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://aydek.yildiz.edu.tr",
+     "https://aydek.yildiz.edu.tr/Home/OnBasvuru",
+     "https://aydek.yildiz.edu.tr/ContentFiles/aydekyonergesi2026.pdf"
+    ]
+   }
   },
   "459cffda51e2": {
    "id": "459cffda51e2",
@@ -9192,7 +9237,21 @@
    "yayin": "2026-12-31",
    "baslangic": "2027-01-04",
    "bitis": "2027-01-25",
-   "ilk_gorulme": "2026-12-31"
+   "ilk_gorulme": "2026-12-31",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://ilan.yyu.edu.tr",
+     "https://www.yyu.edu.tr/Birimler/555/sayfalar/2112"
+    ]
+   }
   },
   "569744e72ac6": {
    "id": "569744e72ac6",
@@ -9205,7 +9264,23 @@
    "yayin": "2026-12-31",
    "baslangic": "2027-01-04",
    "bitis": "2027-01-18",
-   "ilk_gorulme": "2026-12-31"
+   "ilk_gorulme": "2026-12-31",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Ön lisans",
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": 35,
+    "basvuru_linkleri": [
+     "https://www.yyu.edu.tr",
+     "https://ilan.yyu.edu.tr",
+     "https://www.yyu.edu.tr/Birimler/555/sayfalar/7435"
+    ]
+   }
   },
   "b29690b9b834": {
    "id": "b29690b9b834",
@@ -10552,7 +10627,8 @@
     "ogrenim": [],
     "azami_yas": null,
     "basvuru_linkleri": []
-   }
+   },
+   "kalkti": true
   },
   "0a200eb3d42c": {
    "id": "0a200eb3d42c",
@@ -11526,6 +11602,246 @@
     "azami_yas": null,
     "basvuru_linkleri": [
      "https://kariyerkapisi.gov.tr/isealim"
+    ]
+   }
+  },
+  "0efbbde1db9b": {
+   "id": "0efbbde1db9b",
+   "kurum": "İzmir Demokrasi Üniversitesi",
+   "baslik": "2 araştırma görevlisi alacak",
+   "sayi": 2,
+   "tur": "Akademik",
+   "il": "İzmir",
+   "belediye": false,
+   "yayin": "2026-12-31",
+   "baslangic": "2026-12-31",
+   "bitis": "2027-01-14",
+   "ilk_gorulme": "2027-01-01",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://ubys.idu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1",
+     "https://ubys.idu.edu.tr/HRM/AkademikBasvuru/Perso",
+     "https://muhendislik.idu.edu.tr"
+    ]
+   }
+  },
+  "baf77bf755b6": {
+   "id": "baf77bf755b6",
+   "kurum": "İzmir Demokrasi Üniversitesi",
+   "baslik": "1 araştırma görevlisi alacak",
+   "sayi": 1,
+   "tur": "Akademik",
+   "il": "İzmir",
+   "belediye": false,
+   "yayin": "2026-12-31",
+   "baslangic": "2026-12-31",
+   "bitis": "2027-01-14",
+   "ilk_gorulme": "2027-01-01",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://ubys.idu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1",
+     "https://ubys.idu.edu.tr/HRM/AkademikBasvuru/Perso",
+     "https://hukuk.idu.edu.tr"
+    ]
+   }
+  },
+  "00fcf73620e9": {
+   "id": "00fcf73620e9",
+   "kurum": "İnönü Üniversitesi",
+   "baslik": "1 öğretim elemanı alacak",
+   "sayi": 1,
+   "tur": "Akademik",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-31",
+   "baslangic": "2026-12-31",
+   "bitis": "2027-01-14",
+   "ilk_gorulme": "2027-01-01",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://www.inonu.edu.tr/personeldb",
+     "https://www.inonu.edu.tr",
+     "https://www.turkiye.gov.tr"
+    ]
+   }
+  },
+  "0c6380a7764e": {
+   "id": "0c6380a7764e",
+   "kurum": "İnönü Üniversitesi",
+   "baslik": "1 öğretim üyesi alacak",
+   "sayi": 1,
+   "tur": "Akademik",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-31",
+   "baslangic": "2026-12-31",
+   "bitis": "2027-01-14",
+   "ilk_gorulme": "2027-01-01",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://akademi.inonu.edu.tr/login"
+    ]
+   }
+  },
+  "6a881d67b4e6": {
+   "id": "6a881d67b4e6",
+   "kurum": "Süleyman Demirel Üniversitesi",
+   "baslik": "1 öğretim üyesi alacak",
+   "sayi": 1,
+   "tur": "Akademik",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-31",
+   "baslangic": "2026-12-31",
+   "bitis": "2027-01-14",
+   "ilk_gorulme": "2027-01-01",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "İlköğretim",
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://ikbasvuru.sdu.edu.tr",
+     "http://persdb.sdu.edu.tr"
+    ]
+   }
+  },
+  "1f75e567fa02": {
+   "id": "1f75e567fa02",
+   "kurum": "Manisa Celal Bayar Üniversitesi",
+   "baslik": "3 öğretim elemanı alacak",
+   "sayi": 3,
+   "tur": "Akademik",
+   "il": "Manisa",
+   "belediye": false,
+   "yayin": "2026-12-31",
+   "baslangic": "2026-12-31",
+   "bitis": "2027-01-14",
+   "ilk_gorulme": "2027-01-01",
+   "okundu": true,
+   "ozet": {
+    "kpss": "geçmiyor",
+    "puan_turleri": [],
+    "ogrenim": [
+     "Lisans",
+     "Lisansüstü"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://personel.mcbu.edu.tr/Sayfa/formlartm#baslangic",
+     "https://www.mcbu.edu.tr"
+    ]
+   }
+  },
+  "1778a2e2da57": {
+   "id": "1778a2e2da57",
+   "kurum": "Galatasaray Üniversitesi",
+   "baslik": "2 öğretim görevlisi ve 1 araştırma görevlisi alacak",
+   "sayi": 2,
+   "tur": "Akademik",
+   "il": "",
+   "belediye": false,
+   "yayin": "2026-12-31",
+   "baslangic": "2026-12-31",
+   "bitis": "2027-01-15",
+   "ilk_gorulme": "2027-01-01",
+   "okundu": true,
+   "ozet": {
+    "kpss": "belirsiz",
+    "puan_turleri": [],
+    "ogrenim": [],
+    "azami_yas": null,
+    "basvuru_linkleri": []
+   }
+  },
+  "a9a64f814b6d": {
+   "id": "a9a64f814b6d",
+   "kurum": "Ermenek Belediye Başkanlığı",
+   "baslik": "1 mimar, 1 mühendis alınacaktır.",
+   "sayi": 1,
+   "tur": "Memur",
+   "il": "Karaman",
+   "belediye": true,
+   "yayin": "2026-12-31",
+   "baslangic": "2027-02-15",
+   "bitis": "2027-02-19",
+   "ilk_gorulme": "2027-01-01",
+   "okundu": true,
+   "ozet": {
+    "kpss": "var",
+    "puan_turleri": [
+     "P3"
+    ],
+    "ogrenim": [
+     "Lisans"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://www.ermenek.bel.tr"
+    ]
+   }
+  },
+  "094672a820cb": {
+   "id": "094672a820cb",
+   "kurum": "Çeşme Belediye Başkanlığı",
+   "baslik": "2 memur alacak",
+   "sayi": 2,
+   "tur": "Memur",
+   "il": "İzmir",
+   "belediye": true,
+   "yayin": "2026-11-30",
+   "baslangic": "2027-02-15",
+   "bitis": "2027-02-17",
+   "ilk_gorulme": "2027-01-01",
+   "okundu": true,
+   "ozet": {
+    "kpss": "var",
+    "puan_turleri": [
+     "P3"
+    ],
+    "ogrenim": [
+     "Lisans"
+    ],
+    "azami_yas": null,
+    "basvuru_linkleri": [
+     "https://www.cesme.bel.tr"
     ]
    }
   }
@@ -16749,61 +17065,61 @@
  "kaynaklar": {
   "ilanlar": {
    "durum": "tamam",
-   "son_basari": "2026-12-31T12:17",
-   "sayi": 380,
+   "son_basari": "2027-01-01T12:17",
+   "sayi": 379,
    "mesaj": "HTTP Error 403: Forbidden"
   },
   "sinavlar": {
    "durum": "tamam",
-   "son_basari": "2026-12-31T12:17",
+   "son_basari": "2027-01-01T12:17",
    "sayi": 474
   }
  },
- "guncelleme": "2026-12-31T12:17",
+ "guncelleme": "2027-01-01T12:17",
  "linkler": {
   "http://abas.duzce.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://basvuru.gop.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://mu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://pdb.itu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://pdb.trakya.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://pdb.trakya.edu.tr/pages/formlar#.UbHf4NJM92Y": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://persdb.sdu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://personel.akdeniz.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://personel.aksaray.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://personel.beun.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://personel.beun.edu.tr/icerik/12/mevzuat.html": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://personel.erdogan.edu.tr": {
    "durum": "kirik",
@@ -16811,23 +17127,23 @@
   },
   "http://personel.gazi.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://personel.gop.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://personel.ikc.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://personel.ikc.edu.tr/S/11116/formlar": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://personel.nku.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://ubs.ikc.edu.tr": {
    "durum": "gecici",
@@ -16839,47 +17155,47 @@
   },
   "http://ubys.bartin.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://ubys.bartin.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://ubys.gibtu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://ubys.gibtu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://ubys.tibu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://ubys.tibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://veti.itu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://veti.itu.edu.tr/form/pdb/akademikilanbasvuru2026-3": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://w3.beun.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.afsu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.aksaray.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.alparslan.edu.tr": {
    "durum": "gecici",
@@ -16891,19 +17207,19 @@
   },
   "http://www.artvin.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.atu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.aybu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.balikesir.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.bartin.edu.tr": {
    "durum": "gecici",
@@ -16911,23 +17227,23 @@
   },
   "http://www.bilecikozelidare.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.danistay.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.erbakan.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.eskisehir.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.gantep.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.gibtu.edu.tr": {
    "durum": "gecici",
@@ -16935,7 +17251,7 @@
   },
   "http://www.gumushane.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.gumushane.edu.tr/tr/idari/daire-baskanliklari/personel-daire-baskanligi/formlar": {
    "durum": "kirik",
@@ -16943,15 +17259,15 @@
   },
   "http://www.hacettepe.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.hakkari.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.ilan.sakarya.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.istanbul.edu.tr": {
    "durum": "gecici",
@@ -16971,55 +17287,51 @@
   },
   "http://www.ktun.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
-  },
-  "http://www.ndk.gov.tr": {
-   "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.ohu.edu.tr": {
-   "durum": "gecici",
-   "son": ""
+   "durum": "tamam",
+   "son": "2027-01-01"
   },
   "http://www.ohu.edu.tr/personel/sayfa/akademik-personel-formlari": {
-   "durum": "gecici",
-   "son": ""
+   "durum": "tamam",
+   "son": "2027-01-01"
   },
   "http://www.pau.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.pazar.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.personel.mu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.samsun.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.sbu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.sivas.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.trabzon.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.uludag.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "http://www.uludag.edu.tr/personel": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://.gazi.edu.tr": {
    "durum": "kirik",
@@ -17027,187 +17339,195 @@
   },
   "https://absis.cu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://adiyaman.edu.tr/#": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://aed-basvuru.mcbu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
-  },
-  "https://ais.gazi.edu.tr": {
-   "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://akademi.inonu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://akademi.inonu.edu.tr/login": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://akademikbasvuru.erciyes.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://akademikilan.beu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://akb.sabis.sakarya.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://akbys.sbu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://akds.erbakan.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://aksekimyo.alanya.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://apbs.iuc.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://apbs.osmaniye.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://apbs.osmaniye.edu.tr/anasayfa": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://apbs.osmaniye.edu.tr/puanlama-araci": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
+  },
+  "https://aydek.yildiz.edu.tr": {
+   "durum": "tamam",
+   "son": "2027-01-01"
+  },
+  "https://aydek.yildiz.edu.tr/ContentFiles/aydekyonergesi2026.pdf": {
+   "durum": "tamam",
+   "son": "2027-01-01"
+  },
+  "https://aydek.yildiz.edu.tr/Home/OnBasvuru": {
+   "durum": "tamam",
+   "son": "2027-01-01"
   },
   "https://bandirma.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.ahievran.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.aksaray.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.amasya.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.anadolu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.atu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.bilecik.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.btu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.erdogan.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.esogu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.gop.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.isparta.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.karabuk.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.klu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://basvuru.ohu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://batman.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://batman.edu.tr/Birimler/personel/sayfalar/15691": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://bayburt.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://bayburt.edu.tr/tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://bmyo.giresun.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://bmyo.giresun.edu.tr/tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://bogazici.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://bogazici.edu.tr/tr/announcements": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://bogazici.edu.tr/tr/pages/formlar/343": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://bozok.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://bozok.edu.tr/Dosya/cb4eba1e-6.pdf": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://candir.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://cdn.comu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://cdn.comu.edu.tr/cms/personel/files/1454-01072025-akademik-kadro-atama-kriterleri-guzel-san.pdf": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://cdn.comu.edu.tr/cms/personel/files/1487-01072025-akademik-kadro-atama-kriterleri.pdf": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://cdn.mersin.edu.tr": {
    "durum": "gecici",
@@ -17215,139 +17535,143 @@
   },
   "https://cdn.mersin.edu.tr/public/bulut/birim_1380/ilan_Basvuru_Evraklari/Mersin_Universitesi_Oretim_Uyeliine_Yukseltilme_ve_Atanma_Olcutleri_15.03.2024.pdf": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://cdn.mersin.edu.tr/public/bulut/birim_1380/ilan_Basvuru_Evraklari/Ogretim_Gorevlisi_ve_Arastirma_Gorevlisi_Basvuru_Evraklari/Yabanc_Dille_Eitim_Veren_Programlar.pdf": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://cys.harran.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://edebiyat.istanbul.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://edebiyat.istanbul.edu.tr/tr/_": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://erdogan.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://esakit.eskisehir.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://esube.iskur.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://fef.nevsehir.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://fef.nevsehir.edu.tr/tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://gaunay.gantep.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://genelbasvuru.mku.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://hacettepe.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://hacettepe.edu.tr/duyurular/atama-kriterleri": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://hacettepe.edu.tr/duyurular/atama-kriterleri_2019": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://hacettepe.edu.tr/duyurular/atama-kriterleri_2019basvurukosullari": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://hacibayram.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://hacibayram.edu.tr/personel": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://hukuk.idu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://idari.ahievran.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://idari.ahievran.edu.tr/personel/sayfa/Yonerge/tr/2876": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://idari.btu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://idari.btu.edu.tr/pdb": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://iisbf.alanya.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ikbasvuru.sdu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ilan.aybu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ilan.comu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ilan.dicle.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ilan.dpu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ilan.hacibayram.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ilan.karatekin.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ilan.ktun.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ilan.subu.edu.tr": {
    "durum": "kirik",
    "son": ""
+  },
+  "https://ilan.yyu.edu.tr": {
+   "durum": "tamam",
+   "son": "2027-01-01"
   },
   "https://iwww.emirdag.bel.tr": {
    "durum": "kirik",
@@ -17355,7 +17679,7 @@
   },
   "https://kalite.bartin.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kalite.bartin.edu.tr/form-": {
    "durum": "kirik",
@@ -17363,7 +17687,7 @@
   },
   "https://kalite.sinop.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kalite.sinop.edu.tr/wp-content/uploads/sites/14/2022/10/SNU-ARM-009-KVK-": {
    "durum": "kirik",
@@ -17371,19 +17695,19 @@
   },
   "https://kapadokyaalan.ktb.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kariyerkapisi.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kariyerkapisi.gov.tr/isealim": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kku.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kku.edu.tr/Anasa": {
    "durum": "kirik",
@@ -17391,31 +17715,31 @@
   },
   "https://kku.edu.tr/Anasayfa": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kms.kaysis.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kms.kaysis.gov.tr/Home/Kurum/59441486": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kovan.itu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kovan.itu.edu.tr/s/OTBiITHe7GfqbFG": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kozaklimyo.nevsehir.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://kozaklimyo.nevsehir.edu.tr/tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ksaray.edu.tr": {
    "durum": "kirik",
@@ -17423,79 +17747,79 @@
   },
   "https://kvys.giresun.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://med.ege.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://memuralim.konya.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://mucur.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://muhendislik.idu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://muybis.mu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://muybis.mu.edu.tr/atama/ilanlar": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pays.gtu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pbs.pusula.pau.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pbs.pusula.pau.edu.tr/basvuru/onlinebasvuru.aspx": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.adiyaman.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.adiyaman.edu.tr/tr/dokumanlar": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.alanya.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.bandirma.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.dpu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.dpu.edu.tr/tr/index/sayfa/5512/ogretim-uyesi-basvurulari": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.giresun.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.idu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.idu.edu.tr/?department=1022&page=1372&menu=1553": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.idu.edu.tr/adreslerinde": {
    "durum": "kirik",
@@ -17503,39 +17827,39 @@
   },
   "https://pdb.kastamonu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.kastamonu.edu.tr/index.php/mevzuat/akademik-ilan-mueracaatlarinda-talep-edilen-evrak": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.mersin.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.mersin.edu.tr/tr/idari/personel-daire-baskanligi/sube-mudurlukleri/akademik-personel-sube-mudurlugu/ilan-basvuru-evraklari": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.odu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.odu.edu.tr/files/other/Yonerge.pdf": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.odu.edu.tr/files/other/bilgi/puanlama_tablosu.xlsx": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.samsun.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.siirt.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.siirt.edu.tr/detay/formlar/857540.html": {
    "durum": "kirik",
@@ -17543,151 +17867,151 @@
   },
   "https://pdb.siirt.edu.tr/tr/icerik/formlar": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.sinop.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.sinop.edu.tr/belgeler": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.sinop.edu.tr/wp-content/uploads/sites/111/2021/01/ogretim_Elemani_Kadrolarina_Ait_Basvuru_Dilekcesi-2.doc": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.trakya.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdb.trakya.edu.tr/pages/akademik-yukseltilme": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://pdbilan.kku.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://persdb.isparta.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.batman.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.duzce.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.duzce.edu.tr/duyurular": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.erdogan.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.gazi.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.gumushane.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.gumushane.edu.tr/sayfa/formlar": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.igdir.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.igdir.edu.tr/formlar-ve-belgeler": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.ikcu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.ikcu.edu.tr/Share/CFCA07DB053A9701601EB01177936EFE": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.istanbul.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.istanbul.edu.tr/tr/_": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.istanbul.edu.tr/tr/content/mevzuat/kriterler": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.istanbul.edu.tr/tr/duyurular/1/1": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.iuc.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.iyte.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.iyte.edu.tr/iyte-minimum-akademik-yukseltme-ve-atama-olcutleri-ile-ilgili-esaslar-2": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.karatekin.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.kilis.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.kku.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.mcbu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.mcbu.edu.tr/Sayfa/formlartm#baslangic": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.mu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.mu.edu.tr/tr/dokuman": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.munzur.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.munzur.edu.tr/formlar": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.nevsehir.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.nevsehir.edu.tr/tr/formlar-ve-dilekceler2": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.nevsehir.edu.tr/tr/ogretim-uyesi-atama-": {
    "durum": "gecici",
@@ -17695,11 +18019,11 @@
   },
   "https://personel.nevsehir.edu.tr/tr/ogretim-uyesi-atama-kriterleri": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.ogu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.subu.edu.tr": {
    "durum": "kirik",
@@ -17715,31 +18039,31 @@
   },
   "https://personel.trabzon.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.trabzon.edu.tr/S/3429/formlar": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.yalova.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personel.yalova.edu.tr/Icerik/Detay/01052026-tarihinde-yururluge-giren-": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personelbasvuru.bozok.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personelbasvuru.ebyu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personeldb.ege.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personeldb.ege.edu.tr/tr-1655/akademik_kadro_ve_tayin_isleri_-": {
    "durum": "kirik",
@@ -17747,35 +18071,35 @@
   },
   "https://personelilan.gazi.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personelilan.istiklal.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personelilan.istiklal.edu.tr/adresine": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personelilan.mgu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personelilan.sinop.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://personeltemin.msb.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://prs.yildiz.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://resmigazete.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://rt.edu.tr": {
    "durum": "kirik",
@@ -17787,91 +18111,91 @@
   },
   "https://sbsgm.saglik.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://sbsgm.saglik.gov.tr/Eklenti/41828/0/ozgecmisdoc.doc": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://sgmyo.ege.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://static.adiyaman.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://static.adiyaman.edu.tr/files/42/2025/y%C3%BCkseltilme%20kriterlerimiz.pdf": {
    "durum": "tamam",
-   "son": "2026-12-31"
-  },
-  "https://teftis.saglik.gov.tr": {
-   "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://tibu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://trabzon.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://trabzon.edu.tr/Iletisim": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://turkiye.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://turkiye.gov.tr/ebd?eK=5466&eD=BSF5ZCRYMS&eS=286030": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubs.ikc.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubs.ikc.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubs.yalova.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.bandirma.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.bandirma.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.gibtu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.gibtu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.ibu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.ibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.idu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
+  },
+  "https://ubys.idu.edu.tr/HRM/AkademikBasvuru/Perso": {
+   "durum": "kirik",
+   "son": ""
   },
   "https://ubys.idu.edu.tr/HRM/AkademikBasvuru/Person": {
    "durum": "kirik",
@@ -17879,111 +18203,111 @@
   },
   "https://ubys.idu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.iyte.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.iyte.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.kastamonu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.kastamonu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.ktu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.omu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.omu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.sivas.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://ubys.sivas.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://unikys.omu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://unikys.omu.edu.tr/tr/document_categories/38?document_name=%C3%B6%C4%9Fretim+eleman%C4%B1+ba%C5%9Fvuru+fo": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://unisis.ege.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://unisis.ege.edu.tr/uniapas/registration": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://vgm.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.adiyaman.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.adu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.afsu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.agri.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ahievran.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.akdagmadeni.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.akdeniz.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.akdeniz.edu.tr/tr/duyuru/akdeniz_universitesi_akademik_yukseltme_ve_atama_kriterleri-5402": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.aku.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.alparslan.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.anadolu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ardahan.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ardahan.edu.tr/adresinden": {
    "durum": "kirik",
@@ -17991,31 +18315,31 @@
   },
   "https://www.artvin.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.atu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.bakircay.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.balikesir.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.bandirma.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.basyayla.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.batman.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.başyayla.bel.tr": {
    "durum": "kirik",
@@ -18023,83 +18347,79 @@
   },
   "https://www.beu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.bilecik.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.bogazici.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.bunyan.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.bursa.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
-  "https://www.csb.gov.tr": {
+  "https://www.cesme.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.cu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.cumhuriyet.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.cumhuriyet.edu.tr/personel": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.dentistry.ankara.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
-  },
-  "https://www.devletarsivleri.gov.tr": {
-   "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.devtiyatro.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.dhmi.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.dicle.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.dtcf.ankara.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ebyu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ege.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.emirdag.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.erbakan.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.erciyes.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.erciyes.edu.tr/Files/directive/6d1ea708-4062-4d97-": {
    "durum": "kirik",
@@ -18107,135 +18427,139 @@
   },
   "https://www.erdogan.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
+  },
+  "https://www.ermenek.bel.tr": {
+   "durum": "tamam",
+   "son": "2027-01-01"
   },
   "https://www.eskisehir.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.firat.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.geka.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.gerede.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.gib.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.gibtu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.gibtu.edu.tr/Medya/Birim/Dosya/20260407152754_76c59ec9.pdf": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.gibtu.edu.tr/Medya/Birim/Dosya/20261109114643_c75dff4c.xlsx": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.gibtu.edu.tr/mdbf": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.gtu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.gumushane.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.gundogmus.bel.tr": {
-   "durum": "gecici",
-   "son": "2026-12-30"
+   "durum": "tamam",
+   "son": "2027-01-01"
   },
   "https://www.harran.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.harran.edu.tr/Dosyalar/Baglantilar/y%C3%B6nerge%20": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.hmb.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ibu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.icisleri.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.icisleri.gov.tr/personel": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.igdir.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.igdir.edu.tr/mevzuat": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.inonu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.inonu.edu.tr/personeldb": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.iste.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.istiklal.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.istiklal.edu.tr/pdb/belgeler-ve-formlar": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.istiklal.edu.tr/pdb/formlar": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.itu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.itu.edu.tr/duyurular": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.iuc.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.izmir-dikili.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.kadikoy.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.karabuk.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.kariyerkapisi.gov.tr": {
    "durum": "kirik",
@@ -18243,87 +18567,87 @@
   },
   "https://www.kastamonu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.kastamonu.edu.tr/index.php/tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.kilis.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.klu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.konya.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ktb.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ktu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ktu.edu.tr/personel": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ktun.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.kuzka.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.mcbu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.mersin.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.mersin.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.mesudiye.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.mevzuat.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=28947&MevzuatTur=7&MevzuatTertip=5": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.mgu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.mgu.edu.tr/personel-formlar": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.millisaraylar.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.mku.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.msu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.muhasebat.hmb.gov.tr": {
    "durum": "kirik",
@@ -18331,151 +18655,151 @@
   },
   "https://www.munzur.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.nevsehir.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.odu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ohu.edu.tr": {
-   "durum": "gecici",
-   "son": ""
+   "durum": "tamam",
+   "son": "2027-01-01"
   },
   "https://www.omu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.omu.edu.tr/duyurular": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.omu.edu.tr/tr/duyurular": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osmaniye.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/1": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/10": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/11": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/12": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/13": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/15": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/16": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/17": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/18": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/19": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/2": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/21": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/22": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/25": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/27": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/29": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/3": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/36": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/39": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/45": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/46": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/47": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/5": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/54": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/57": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/6": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/7": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/8": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.osym.gov.tr/SinavGrubu/Index/9": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.pdb.amasya.edu.tr": {
    "durum": "kirik",
@@ -18491,47 +18815,39 @@
   },
   "https://www.safranbolu.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
-  },
-  "https://www.samsun.edu.tr": {
-   "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.saraykent.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.sbb.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.sbu.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.selcuk.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.siirt.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.sinop.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.sivas.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
-  },
-  "https://www.tarimorman.gov.tr": {
-   "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.tarsus.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.tau.edu.tr": {
    "durum": "gecici",
@@ -18539,39 +18855,39 @@
   },
   "https://www.tcdd.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.tcdd.gov.tr/duyurular": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.tcddtasimacilik.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.tekirdag.bel.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.ticaret.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.tika.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.turkiye.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.turkiye.gov.tr/arama?aranan=Kariyer%20Kap%C4%B1s%C4%B1": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.turkiye.gov.tr/hazine-ve-maliye-kariyer-kapisi-kamu-ise-alim?islem=ilan": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.turkiye.gov.tr/sgk-tescil-ve-hizmet-dökümü": {
    "durum": "kirik",
@@ -18579,15 +18895,31 @@
   },
   "https://www.turkiye.gov.tr/sosyal-guvenlik-hitap-hizmet-dokumu": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
+  },
+  "https://www.uludag.edu.tr": {
+   "durum": "tamam",
+   "son": "2027-01-01"
   },
   "https://www.yalova.edu.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
   },
   "https://www.yok.gov.tr": {
    "durum": "tamam",
-   "son": "2026-12-31"
+   "son": "2027-01-01"
+  },
+  "https://www.yyu.edu.tr": {
+   "durum": "tamam",
+   "son": "2027-01-01"
+  },
+  "https://www.yyu.edu.tr/Birimler/555/sayfalar/2112": {
+   "durum": "tamam",
+   "son": "2027-01-01"
+  },
+  "https://www.yyu.edu.tr/Birimler/555/sayfalar/7435": {
+   "durum": "tamam",
+   "son": "2027-01-01"
   }
  }
 }
